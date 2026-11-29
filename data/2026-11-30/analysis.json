@@ -1,0 +1,485 @@
+{
+ "meta": {
+  "model": "sonnet",
+  "mode": "weekly",
+  "session_date": "2026-11-27",
+  "notes": "주간 프리뷰. 11/30 수집본 미도착으로 11/28 yfinance 수집본(11/27 종가) 사용. 웹검색 결과에 2025년 기사가 섞이고 주말 뉴스·이번 주 일정 원문을 확인하지 못해, 경제지표·실적 일정은 통상 발표 규칙에 따른 예정일이며 확정 전 재확인 필요. 개별 종목 설명은 기사 제목·시세 데이터 기반이라 세부 인과는 단정하지 않음. PANW 인수 금액 등 일부 수치는 기사 제목 수준으로만 확인. 신규 해자 위협 확인 못함."
+ },
+ "tickers": {
+  "NVDA": {
+   "headline": "폭락 후 52주 저점권 반등",
+   "move_reasons": [
+    "지난주 +3.1%였으나 1개월 -30%로 낙폭 과대 국면",
+    "11월 AI 투자 거품 우려·CEO 조사 이슈로 52주 저점 근접",
+    "금요일 단축장 +0.8%, 거래량은 평소의 절반 수준"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "급락 후 기술적 반등 구간이나 20일선(169달러) 아래라 추세 전환은 미확인. 11월 고용보고서와 금리 방향이 AI주 변동성을 좌우할 전망.",
+    "key_events": [
+     "12/4(금) 11월 고용보고서",
+     "12/2~12/4 ISM 제조·서비스업",
+     "규제·조사 관련 헤드라인"
+    ],
+    "watch_points": [
+     "20일선(169달러) 회복 여부",
+     "10년물 4.9% 부근 흐름",
+     "SEC·의회 조사 진행 상황"
+    ]
+   },
+   "analyst_take": "11/12 BMO·골드만·씨티·RBC가 목표가를 220~240달러로 하향했고 키뱅크는 중립으로 낮춤. 컨센서스 평균 242달러로 현재가 대비 여력은 크나 하향 추세임.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "SEC 집행팀 회계 조사·캘리포니아 AG 중국 유출 소환장",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://cappnotes.substack.com/p/closing-look-friday-november-20-2026"
+     },
+     {
+      "issue": "CEO 관련 이사회 조사·의회 중국 칩 유출 압박",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://thenextweb.com/news/house-chairs-jensen-huang-briefing-megaspeed"
+     },
+     {
+      "issue": "美, AI칩 원격접속 우회 차단 규칙 강화",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262307685-us-stock-nasdaq-falls-nvidia-amd-drops-us-ai-chip-curbs-tradingkey"
+     }
+    ],
+    "verdict": "규제·조사 이슈는 진행 중이나 CUDA 생태계 훼손 신호는 새로 확인되지 않음"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "반등 확인 전 추가매수 자제",
+    "if_up": "20일선(169달러) 회복 시 → 비중 유지하며 반등 지속 여부 확인, 추격 추가는 자제",
+    "if_down": "52주 저점(124.5달러) 이탈 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 124.5,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 169.32,
+      "basis": "20일선"
+     }
+    ],
+    "risk": "규제 조사 확대나 AI 투자 둔화 신호가 나오면 반등이 무너질 수 있음"
+   },
+   "sources": [
+    {
+     "title": "Nvidia Just Had Its Worst 5 Days Since 2022",
+     "url": "https://247wallst.com/investing/2026/11/11/nvidia-just-had-its-worst-5-days-since-2022-worse-than-the-deepseek-crash/"
+    },
+    {
+     "title": "Nvidia touches a 52-week low",
+     "url": "https://www.wealthprofessional.ca/investments/equity-markets/wall-street-absorbs-the-hit-as-nvidia-touches-a-52-week-low/394013"
+    },
+    {
+     "title": "Stock Futures... Nvidia Slides Premarket on Huang Probe",
+     "url": "https://www.morningstar.com/news/dow-jones/202611092199/stock-futures-treasurys-steady-but-nvidia-slides-prema"
+    }
+   ]
+  },
+  "GOOGL": {
+   "headline": "TPU 기대 속 완만한 반등",
+   "move_reasons": [
+    "지난주 +0.8%로 지수 대비 약한 흐름",
+    "1개월 -15%, 200일선(336달러) 아래 약세 추세",
+    "TPU 경쟁력·클라우드 기대와 대규모 투자비 부담 공존"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "이번 주 개별 실적 일정 없음. 52주 저점(263달러) 근처 지지 여부와 AI 업종 심리에 연동될 전망.",
+    "key_events": [
+     "개별 실적 없음(차기 2027/02/04)",
+     "12/4(금) 11월 고용보고서"
+    ],
+    "watch_points": [
+     "52주 저점(262.73달러) 방어",
+     "20일선(282.6달러) 회복",
+     "AI 투자비·TPU 외부 공급 뉴스"
+    ]
+   },
+   "analyst_take": "10월 말 시티(375달러)·웰스파고(365달러)·번스타인(325달러)이 목표가를 낮췄으나 컨센서스 평균 395달러로 매수 의견이 압도적임. 투자비 증가 부담이 하향의 핵심 논리임.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음(확인된 기사 기준)"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "저점 지지 확인하며 보유",
+    "if_up": "20일선(282.6달러) 회복 시 → 보유 유지, 50일선(316.8달러)까지 반등 여부 확인",
+    "if_down": "52주 저점(262.73달러) 이탈 시 → 비중 축소 여부 점검",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 262.73,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 282.61,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 316.79,
+      "basis": "50일선"
+     }
+    ],
+    "risk": "AI 투자비 부담 확대와 시장 전반 약세가 이어질 경우"
+   },
+   "sources": [
+    {
+     "title": "Alphabet's TPUs Now Rank Second Only to Nvidia",
+     "url": "https://www.tikr.com/blog/alphabets-tpus-now-rank-second-only-to-nvidia-in-compute-built-google-cloud-shows-it"
+    },
+    {
+     "title": "Alphabet Fell 10% on a $9.1B Cash Burn",
+     "url": "https://www.tikr.com/blog/alphabet-fell-10-on-a-9-1-billion-cash-burn-do-two-new-tpus-make-it-a-buy"
+    }
+   ]
+  },
+  "MU": {
+   "headline": "주간 -6%, 금요일 +7.6% 반등",
+   "move_reasons": [
+    "지난주 -6.3%, 1개월 -34%로 고점(1,255달러) 대비 큰 조정",
+    "금요일 단축장에서 반도체 반등(SOX +4.7%)과 함께 +7.6%",
+    "메모리 사이클 고점 논란·HBM 증설 공급과잉 우려 지속"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "실적(12/18)은 이번 주가 아니라 반도체 업종 심리와 금리에 연동될 전망. 단기 반등이나 20일선(728달러) 아래라 변동성 큼.",
+    "key_events": [
+     "차기 실적 12/18",
+     "12/4(금) 11월 고용보고서",
+     "AVGO 등 반도체 실적(일정 확인 필요)"
+    ],
+    "watch_points": [
+     "20일선(728달러) 회복",
+     "DRAM·HBM 가격 동향",
+     "삼성·SK하이닉스 HBM 경쟁 뉴스"
+    ]
+   },
+   "analyst_take": "yfinance상 최근 목표가 변경 기록은 없고 컨센서스 평균 약 1,530달러·44/49 매수로 낙관적임. 현재가와 괴리가 커 실적 전후 눈높이 조정 가능성에 유의해야 함.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "HBM·첨단 DRAM 공정 기술력과 3사 과점 구조",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음(HBM 증설 공급과잉 우려는 기존 논의, 구조 변화 신호 아님)"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "반등 확인 전 변동성 관리",
+    "if_up": "20일선(728달러) 회복 시 → 보유 유지, 200일선(778달러)까지 반등 여부 확인",
+    "if_down": "금요일 반등분 반납하며 600달러대 초반으로 밀릴 시 → 비중 일부 축소 검토(가격 기준 시장 데이터상 별도 지지선 없음)",
+    "levels": [
+     {
+      "label": "저항",
+      "price": 728.44,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 777.66,
+      "basis": "200일선"
+     }
+    ],
+    "risk": "메모리 가격 고점 논란이 실적 가이던스에서 확인될 경우"
+   },
+   "sources": [
+    {
+     "title": "Why Micron Stock Keeps Going Down",
+     "url": "https://www.fool.com/investing/2026/11/05/why-micron-stock-keeps-going-down/"
+    },
+    {
+     "title": "Doubling HBM capacity oversupply headwind?",
+     "url": "https://invezz.com/news/2026/09/07/micron-stock-could-doubling-hbm-capacity-create-an-oversupply-headwind/"
+    }
+   ]
+  },
+  "BE": {
+   "headline": "주간 -3%, 금요일 +6.6% 반등",
+   "move_reasons": [
+    "지난주 -3.0%, 1개월 -28.5%로 AI 전력주 조정 지속",
+    "11월 중순 AI 전력 트레이드 반등 시도 후 재차 약세",
+    "금요일 단축장 +6.6%로 낙폭 일부 만회"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "이번 주 개별 실적 없음. AI 데이터센터 투자 심리와 금리에 따라 큰 폭 변동이 예상됨.",
+    "key_events": [
+     "개별 실적 없음(차기 2027/02/05)",
+     "12/4(금) 11월 고용보고서"
+    ],
+    "watch_points": [
+     "20일선(180.5달러) 회복",
+     "데이터센터 수주 뉴스",
+     "10년물 금리"
+    ]
+   },
+   "analyst_take": "11/3 바클레이즈가 목표가를 289달러로 낮췄고(의견 Overweight) RBC는 335달러 유지, 시티는 284달러로 소폭 상향. 컨센서스 평균 279달러로 현재가 대비 여력이 큼.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "고체산화물 연료전지(SOFC) 기술과 데이터센터 현지발전 납품 실적",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음(확인된 기사 기준)"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "변동성 감안해 비중 관리",
+    "if_up": "20일선(180.5달러) 회복 시 → 보유 유지, 추격 추가는 자제",
+    "if_down": "금요일 반등분을 반납하고 140달러대로 밀릴 시 → 비중 축소 여부 점검(가격 기준 시장 데이터상 별도 지지선 없음)",
+    "levels": [
+     {
+      "label": "저항",
+      "price": 180.5,
+      "basis": "20일선"
+     }
+    ],
+    "risk": "AI 데이터센터 투자 둔화 우려가 재부각될 경우"
+   },
+   "sources": [
+    {
+     "title": "Bloom Energy Is Down 27% in a Month",
+     "url": "https://247wallst.com/investing/2026/11/13/bloom-energy-is-down-27-in-a-month-what-will-it-take-to-get-be-stock-back-to-250/"
+    },
+    {
+     "title": "Bloom Energy Climbs 12% as AI Power Trade Rebounds",
+     "url": "https://www.ibtimes.com.au/bloom-energy-shares-ai-data-centre-spending-1878390"
+    }
+   ]
+  },
+  "PANW": {
+   "headline": "실적 호조 후 주간 +1.4%",
+   "move_reasons": [
+    "11/19 분기 실적 호조·가이던스 상향, Applied Compute 인수 발표",
+    "지난주 +1.4%, 금요일 +3.0%로 50일선 부근 회복",
+    "1개월 -7%로 고점(432달러) 대비는 조정 상태"
+   ],
+   "driver_type": "개별이슈",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "이번 주 개별 실적은 없고 사이버보안 동종사(CRWD 등) 실적이 업종 심리에 영향 줄 전망. 50일선(366달러) 안착 여부가 관건.",
+    "key_events": [
+     "개별 실적 없음(차기 2027/02/17)",
+     "CRWD 등 보안 실적(일정 확인 필요)"
+    ],
+    "watch_points": [
+     "50일선(366달러) 안착",
+     "동종사 실적 반응",
+     "인수 통합 관련 뉴스"
+    ]
+   },
+   "analyst_take": "11/12 제프리스가 목표가를 450달러에서 400달러로 낮췄고, 실적 후 투자은행들의 상향 보도가 있었음. 컨센서스 평균 412달러·중간값 425달러로 매수 의견 우세함.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음(확인된 기사 기준)"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "50일선 안착 확인 후 판단",
+    "if_up": "52주 고점(432달러) 방향 상승 시 → 추격보다 눌림 시 분할 진입 검토",
+    "if_down": "20일선(339달러) 이탈 시 → 진입 보류, 200일선(285달러)까지 조정 여지 감안",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 339.03,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 432.33,
+      "basis": "52주 고점"
+     },
+     {
+      "label": "목표",
+      "price": 412.12,
+      "basis": "증권사 평균 목표가"
+     }
+    ],
+    "risk": "동종 보안주 실적 부진 시 업종 동반 약세 가능성"
+   },
+   "sources": [
+    {
+     "title": "Palo Alto Networks Raises Outlook, Buys Applied Compute",
+     "url": "https://www.mitrade.com/insights/news/live-news/article-8-2265167-20261119"
+    },
+    {
+     "title": "PANW Q1 beat, raised guidance, Applied Compute",
+     "url": "https://pandaforecast.com/financial-news/palo-alto-networks-q1-beat-raised-guidance-applied-compute/"
+    }
+   ]
+  }
+ },
+ "strategy_summary": {
+  "overview": "지난주 급락 뒤 금요일 반등(S&P +1.6%, 나스닥 +2.3%)했으나 추세 전환 확인 전이라 보유 종목은 유지하며 변동성 관리에 집중. 11월 고용보고서(12/4)와 10년물 4.9%대 금리가 이번 주 방향을 좌우할 전망.",
+  "focus": [
+   "12/4(금) 11월 고용보고서와 금리 반응",
+   "NVDA 20일선(169달러)·MU 20일선(728달러) 회복 여부",
+   "VIX 23.8 안정 여부"
+  ]
+ },
+ "news": {
+  "market_wrap": "지난주(4거래일) S&P500 +1.7%, 나스닥 +1.0%, 다우 +3.4%로 마감했고 금요일 단축장에서 반도체 주도로 크게 반등함. 반도체지수는 주간 -2.5%로 부진했으나 VIX는 주간 -34%(23.8)로 안정됨.",
+  "mood": "중립",
+  "top_news": [
+   {
+    "rank": 1,
+    "title": "AI·반도체 변동성 지속",
+    "summary": "엔비디아는 11월 들어 52주 저점까지 밀린 뒤 반등 중임. 금요일 SOX 반등이 지속될지가 이번 주 관건임.",
+    "impact": "혼조",
+    "affects": "NASDAQ",
+    "why": "AI 대형주 비중이 커서 반도체 흐름이 나스닥 방향을 좌우함.",
+    "source": "247WallSt",
+    "url": "https://247wallst.com/investing/2026/11/11/nvidia-just-had-its-worst-5-days-since-2022-worse-than-the-deepseek-crash/"
+   },
+   {
+    "rank": 2,
+    "title": "11월 고용보고서·금리 경계",
+    "summary": "10년물이 4.94%로 5% 근처에 있어 12/4 고용지표가 금리와 연준 기대를 흔들 수 있음. 확정 일정은 재확인 필요함.",
+    "impact": "혼조",
+    "affects": "둘다",
+    "why": "고용 강세는 금리를 올려 성장주 밸류에이션에 부담을 줌.",
+    "source": "market.json(10년물)",
+    "url": "https://www.morningstar.com/news/dow-jones/202611092199/stock-futures-treasurys-steady-but-nvidia-slides-prema"
+   },
+   {
+    "rank": 3,
+    "title": "알파벳 TPU 경쟁 구도",
+    "summary": "TPU가 엔비디아에 이은 2위 연산 인프라로 평가받으며 AI 칩 경쟁 구도 논의가 이어짐.",
+    "impact": "혼조",
+    "affects": "NASDAQ",
+    "why": "AI 칩 점유율 변화 기대가 엔비디아·알파벳 주가에 반대로 작용함.",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/alphabets-tpus-now-rank-second-only-to-nvidia-in-compute-built-google-cloud-shows-it"
+   },
+   {
+    "rank": 4,
+    "title": "AI 전력 인프라 반등 시도",
+    "summary": "블룸에너지 등 AI 전력주가 급락 후 반등을 시도함. 데이터센터 투자 심리 회복 여부가 관건임.",
+    "impact": "상승",
+    "affects": "S&P500",
+    "why": "AI 인프라 투자 지속 기대가 산업·유틸리티 업종 심리를 지지함.",
+    "source": "IBTimes",
+    "url": "https://www.ibtimes.com.au/bloom-energy-shares-ai-data-centre-spending-1878390"
+   },
+   {
+    "rank": 5,
+    "title": "사이버보안 업종 실적 시즌",
+    "summary": "팔로알토는 실적 호조와 가이던스 상향 뒤 회복 중이며 동종사 실적이 이번 주 업종 심리를 가를 수 있음.",
+    "impact": "상승",
+    "affects": "NASDAQ",
+    "why": "소프트웨어·보안 실적이 기술주 투자심리에 영향을 줌.",
+    "source": "Mitrade",
+    "url": "https://www.mitrade.com/insights/news/live-news/article-8-2265167-20261119"
+   }
+  ],
+  "tonight": [
+   "월요일 밤 미국 주요 지표 없음 가능성(확인 못함)",
+   "23:30 미국장 개장, 주말 이후 반도체 반등 지속 여부 확인",
+   "11월 월말·12월 첫 거래일 자금 흐름 주시"
+  ]
+ },
+ "week_ahead": {
+  "themes": [
+   "12/4 고용보고서와 금리 방향",
+   "AI·반도체 낙폭 반등 지속 여부",
+   "연말 앞두고 변동성(VIX 24) 관리"
+  ],
+  "calendar": [
+   {
+    "date": "12/2(수)",
+    "time": "00:00",
+    "event": "미국 11월 ISM 제조업지수(예정)",
+    "importance": "상"
+   },
+   {
+    "date": "12/2(수)",
+    "time": "00:00",
+    "event": "미국 10월 JOLTS 구인건수(예정)",
+    "importance": "중"
+   },
+   {
+    "date": "12/2(수)",
+    "time": "22:15",
+    "event": "미국 11월 ADP 민간고용(예정)",
+    "importance": "중"
+   },
+   {
+    "date": "12/3(목)",
+    "time": "22:30",
+    "event": "미국 주간 신규 실업수당 청구(예정)",
+    "importance": "중"
+   },
+   {
+    "date": "12/4(금)",
+    "time": "00:00",
+    "event": "미국 11월 ISM 서비스업지수(예정)",
+    "importance": "상"
+   },
+   {
+    "date": "12/4(금)",
+    "time": "22:30",
+    "event": "미국 11월 고용보고서(비농업고용·실업률)",
+    "importance": "상"
+   },
+   {
+    "date": "12/5(토)",
+    "time": "00:00",
+    "event": "미시간대 12월 소비자심리 예비치(예정)",
+    "importance": "하"
+   }
+  ],
+  "earnings": [
+   {
+    "date": "12/2(수)",
+    "ticker": "CRWD",
+    "note": "사이버보안, 일정 재확인 필요"
+   },
+   {
+    "date": "12/2(수)",
+    "ticker": "CRM",
+    "note": "장 마감 후, 일정 재확인 필요"
+   },
+   {
+    "date": "12/3(목)",
+    "ticker": "MRVL",
+    "note": "AI 반도체, 일정 재확인 필요"
+   },
+   {
+    "date": "12/3(목)",
+    "ticker": "SNOW",
+    "note": "클라우드 소프트웨어, 일정 재확인 필요"
+   },
+   {
+    "date": "12/4(금)",
+    "ticker": "AVGO",
+    "note": "AI 반도체, 일정 재확인 필요(주 후반 가능성)"
+   }
+  ]
+ }
+}
