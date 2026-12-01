@@ -64,7 +64,8 @@ jobs:
             *)    python main.py deliver 2>&1 | tee output/run.log ;;
           esac
       - name: Record sent
-        if: success() && github.event_name != 'workflow_dispatch'
+        # 정기 전송(push·예약·mode 없이 수동 실행)만 전송 기록 → 이후 지연된 예약 실행이 중복 전송하지 않음
+        if: success() && !github.event.inputs.mode
         run: |
           git add data/ || true
           git diff --cached --quiet && exit 0
