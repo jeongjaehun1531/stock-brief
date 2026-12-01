@@ -9,13 +9,15 @@ API 크레딧 없이 **GitHub Actions(무료) + Claude 예약 작업(구독)** �
 
 | 시각(KST) | 어디서 | 무엇을 | 결과 |
 |---|---|---|---|
-| 07:10 | GitHub Actions `1) Collect` | yfinance로 종가·등락률·지수·목표가·증권사 액션 수집 | `data/<날짜>/market.json` |
-| 08:05 | Claude 예약 작업 | `ANALYST.md` 지침대로 웹검색 분석 (Sonnet) | `data/<날짜>/analysis.json` |
-| 08:25~08:50 | GitHub Actions `2) Render & send` | analysis 대기 → 카드 렌더 → **08:50 텔레그램 전송** | 카드 앨범 + HTML 리포트 |
+| 07:45 | Claude 예약 작업 | `data/<날짜>/request.txt` push → 시세 수집을 **즉시** 깨움 | |
+| 07:46~ | GitHub Actions `1) Collect` (push로 시작) | yfinance로 종가·등락률·지수·목표가·이동평균 수집 | `data/<날짜>/market.json` |
+| ~08:20 | Claude 예약 작업 | `ANALYST.md` 지침대로 웹검색 분석 (Sonnet) → push | `data/<날짜>/analysis.json` |
+| ~08:50 | GitHub Actions `2) Render & send` (push로 시작) | 카드 렌더 → 08:50 까지 대기 → **텔레그램 전송** | 카드 앨범 + HTML 리포트 |
 
-- **숫자는 yfinance**(정확), **해석은 Claude**(등락 이유·주간 전망·증권사 의견 요약·Top 5 뉴스)
-- Claude 분석이 08:48까지 없으면 시세·목표가만 담아 전송 (브리핑은 항상 도착)
-- 수집 단계가 실패해도 전송 단계에서 직접 다시 수집
+- **숫자는 yfinance**(정확), **해석은 Claude**(등락 이유·주간 전망·해자 점검·대응 전략·Top 5 뉴스)
+- GitHub 예약 실행(cron)은 수 시간씩 지연될 수 있어(2026-11 실제 4~12시간 지연) **push 로 바로 시작**하는 구조.
+  예약 실행은 예비용으로 남아 있고, 이미 수집·전송됐으면 건너뜀 (`sent.txt` 로 중복 전송 방지)
+- 텔레그램 연결이 끊기면 최대 5회 재시도, 그래도 실패하면 실패 알림이 텔레그램으로 옴
 
 ## md 파일로 제어 (코드 수정 불필요)
 
