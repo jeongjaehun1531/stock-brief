@@ -51,6 +51,14 @@ def collect_market(cfg) -> dict:
 
 
 def cmd_collect(cfg, args):
+    d = day_dir(args.day)
+    if args.if_missing:
+        if (d / "sent.txt").exists():
+            log.info("오늘 브리핑은 이미 전송됨 — 수집 건너뜀")
+            return
+        if (d / "market.json").exists() and load_market(d / "market.json").get("source") == "yfinance":
+            log.info("market.json 이미 있음 — 수집 건너뜀")
+            return
     data = collect_market(cfg)
     path = save_market(day_dir(args.day) / "market.json", **data)
     bad = [s for s, q in data["quotes"].items() if q.error or q.close is None]
@@ -233,6 +241,7 @@ def main(argv=None) -> int:
     ap.add_argument("--no-wait", action="store_true", help="대기 없이 즉시 진행")
     ap.add_argument("--dry-run", action="store_true", help="전송하지 않음")
     ap.add_argument("--force", action="store_true", help="이미 전송했어도 다시 전송")
+    ap.add_argument("--if-missing", action="store_true", help="collect: 이미 수집·전송됐으면 건너뜀")
     ap.add_argument("--send", action="store_true", help="mock 결과도 전송")
     ap.add_argument("--weekly", action="store_true", help="mock 을 주간 프리뷰 형식으로")
     args = ap.parse_args(argv)

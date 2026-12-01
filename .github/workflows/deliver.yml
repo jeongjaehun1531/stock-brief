@@ -1,10 +1,14 @@
 name: 2) Render & send briefing
 
-# 한국시간 월~토 08:25 시작 — Claude 분석(analysis.json) 대기 → 카드 렌더 → 08:50 텔레그램 전송
-#   화~토: 전일 종가 브리핑 / 월: 주간 프리뷰
+# 카드 렌더 → 08:50 텔레그램 전송 (화~토: 전일 종가 브리핑 / 월: 주간 프리뷰)
+# 주 실행 경로: Claude 예약 분석이 data/<날짜>/analysis.json 을 push → 즉시 시작해 08:50 까지 대기 후 전송
+#   (GitHub 예약 실행은 수 시간씩 지연될 수 있어 예비용으로만 유지 — 이미 보냈으면 건너뜀)
 on:
+  push:
+    branches: [main]
+    paths: ["data/*/analysis.json"]
   schedule:
-    - cron: "25 23 * * 0-5"     # UTC 일~금 23:25 = KST 월~토 08:25
+    - cron: "25 23 * * 0-5"     # 예비: UTC 일~금 23:25 = KST 월~토 08:25 (지연 가능)
   workflow_dispatch:
     inputs:
       mode:
@@ -37,6 +41,8 @@ jobs:
       MAIL_TO: ${{ secrets.MAIL_TO }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -58,7 +64,7 @@ jobs:
             *)    python main.py deliver 2>&1 | tee output/run.log ;;
           esac
       - name: Record sent
-        if: success() && github.event_name == 'schedule'
+        if: success() && github.event_name != 'workflow_dispatch'
         run: |
           git add data/ || true
           git diff --cached --quiet && exit 0

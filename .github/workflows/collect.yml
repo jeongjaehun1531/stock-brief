@@ -1,10 +1,14 @@
 name: 1) Collect market data
 
-# 한국시간 월~토 07:10 — yfinance 로 시세·목표가 수집 → data/<날짜>/market.json 커밋
-#   화~토: 전일 종가 브리핑용 / 월: 주간 프리뷰용(금요일 종가·주간 수익률)
+# yfinance 로 시세·목표가 수집 → data/<날짜>/market.json 커밋
+# 주 실행 경로: Claude 예약 분석(07:45 KST)이 data/<날짜>/request.txt 를 push → 즉시 실행
+#   (GitHub 예약 실행은 수 시간씩 지연될 수 있어 예비용으로만 유지)
 on:
+  push:
+    branches: [main]
+    paths: ["data/*/request.txt"]
   schedule:
-    - cron: "10 22 * * 0-5"     # UTC 일~금 22:10 = KST 월~토 07:10
+    - cron: "10 22 * * 0-5"     # 예비: UTC 일~금 22:10 = KST 월~토 07:10 (지연 가능)
   workflow_dispatch:
 
 permissions:
@@ -27,7 +31,13 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python main.py collect
+      - name: Collect
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python main.py collect --if-missing   # 이미 수집됐거나 전송 끝났으면 건너뜀
+          else
+            python main.py collect
+          fi
       - name: Commit market.json
         run: |
           git config user.name  "stock-brief-bot"

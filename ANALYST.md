@@ -10,7 +10,7 @@
 | 분석 모델 | **sonnet** (Agent 도구의 `model` 값으로 서브에이전트에게 분석 위임) |
 | 종목당 웹검색 | 최대 **4회** (이 중 1회는 해자 점검용) |
 | 뉴스 웹검색 | 최대 **6회** |
-| market.json 대기 | 최대 **25분** (2분 간격 `git pull`) |
+| market.json 대기 | 수집 요청 후 최대 **15분** (1분 간격 `git pull`) |
 | push 마감 | **08:45 KST** (이후엔 완성된 부분까지라도 즉시 push) |
 
 ## 요일별 모드
@@ -23,7 +23,10 @@
 ## 작업 절차
 
 1. **날짜 폴더·모드 확인**: 한국시간 오늘 날짜 `YYYY-MM-DD` → `data/<날짜>/`, 요일로 위 모드 결정
-2. **시세 파일 대기**: `data/<날짜>/market.json` 이 있을 때까지 `git pull` 반복 (위 대기 시간까지).
+2. **시세 수집 요청**: `data/<날짜>/request.txt` 에 현재 시각을 적어 바로 `git commit -m "request: <날짜>"` → `git push`.
+   이 push 가 GitHub Actions `1) Collect` 를 **즉시** 실행시킨다 (보통 2~3분). 이미 `data/<날짜>/market.json` 이 있으면
+   (`source` 가 `yfinance`) 요청 없이 그대로 쓴다.
+   - 그 뒤 `data/<날짜>/market.json` 이 생길 때까지 1분 간격 `git pull` (위 대기 시간까지).
    - 끝내 없으면 **비상 모드**: Yahoo Finance 종목 페이지(`https://finance.yahoo.com/quote/<티커>/`)를 WebFetch 로 읽어
      `data/<날짜>/market_web.json` 을 작성하고 (형식은 `briefing/web_market.py` 상단 설명)
      `python main.py build-web-market` 실행 → market.json 생성. 지수는 S&P 500(^GSPC)·NASDAQ(^IXIC)만이라도 채움.
@@ -32,7 +35,8 @@
    서브에이전트가 `data/<날짜>/analysis.json` 을 작성한다.
 4. **검사**: `python -m briefing.validate data/<날짜>` → ❌ 이면 지적된 부분만 고쳐 다시 검사 (최대 2회).
 5. **업로드**: `git add data/<날짜>/` → `git commit -m "analysis: <날짜>"` → `git push`
-   (거절되면 `git pull --rebase` 후 다시 push). 텔레그램 전송은 GitHub Actions 가 08:50 에 자동으로 한다.
+   (거절되면 `git pull --rebase` 후 다시 push). 이 push 가 GitHub Actions `2) Render & send` 를 **즉시** 실행시키고,
+   전송 단계가 08:50 까지 기다렸다가 텔레그램으로 보낸다. analysis.json push 는 **한 번만** (검사 통과 후).
 6. 사람에게 묻지 않는다. 막히는 부분은 가장 합리적으로 판단하고 analysis.json 의 `meta.notes` 에 적는다.
 
 ---
