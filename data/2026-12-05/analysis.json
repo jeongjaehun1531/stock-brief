@@ -1,0 +1,203 @@
+{
+ "meta": {"mode": "daily", "model": "sonnet", "session_date": "2026-12-04",
+  "notes": "MU·BE·GOOGL·PANW 는 12/4 개별 원인을 보도에서 확인하지 못해 섹터·지수 연동으로 기술함(AP·Motley Fool 등에 언급 없음). NVDA 10-Q 제출 지연은 Semafor 인용 보도(Unusual Whales·Forbes)이며 AP 마감 기사에는 없음, 사유·시한 불명. NVDA 12/4 기존 위협 3건은 new:false. FOMC 12/8~9(결정 한국시간 12/10 04:00)는 11/8 로이터 기사 근거, 인상 확률은 당시 수치(약 80%)라 기사 문구로만 표현. 미국 CPI 등 다음 주 세부 일정은 확인 못해 제외. 웹검색 14회, WebFetch 8회(1회 실패)."},
+ "tickers": {
+  "NVDA": {
+   "headline": "10-Q 지연 보도에 -7.8%",
+   "move_reasons": ["분기보고서(10-Q) 제출 지연 보도로 불확실성 확대", "황 CEO 청문회 직후 중국 유출 논란 부담", "OpenAI 매출 부진 보도로 AI 수익성 의심 재부각"],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "부정",
+    "summary": "10-Q 제출 여부와 SEC·의회 이슈가 단기 주가를 좌우할 전망. 12/9 FOMC 결과에 따른 금리 변동도 변수임.",
+    "key_events": ["10-Q 제출 여부(시한 12/4 경과, 공시 확인 필요)", "12/10(목) 04:00 FOMC 결정(한국시간)"],
+    "watch_points": ["10-Q 제출 시기와 위험요인 공시 내용", "52주 저점(124.5달러) 재접근 여부", "SOX 반도체지수 반등 여부"]
+   },
+   "analyst_take": "11/12 BMO·골드만·씨티·RBC가 목표가를 220~240달러로 낮췄으나 Buy 계열을 유지했고, KeyBanc는 Sector Weight로 하향함. 컨센서스 평균 목표가 약 239달러로 현재가 대비 괴리가 큼.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+    "status": "주의",
+    "threats": [
+     {"issue": "10-Q 제출 지연 보도(SEC 조사 연계 우려)", "type": "규제", "severity": "중간", "new": true, "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"},
+     {"issue": "의회 中 칩 우회 유출 조사·황 증언", "type": "규제", "severity": "중간", "new": false, "url": "https://hdfcsky.com/news/nasdaq-composite-slips-0-76percent-to-24611-68-as-nvidia-falls-3-31percent-on-capitol-hill-scrutiny-and-ai-trade-retreats"},
+     {"issue": "SEC 집행팀 회계 조사·캘리포니아 AG 소환장", "type": "규제", "severity": "중간", "new": false, "url": "https://cappnotes.substack.com/p/closing-look-friday-november-20-2026"}
+    ],
+    "verdict": "경쟁 구조 훼손은 아직 없으나 규제·공시 리스크가 누적돼 경계 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "공시 불확실성 해소 전 관망 유지",
+    "if_up": "20일선(157달러) 회복 시 → 비중 유지, 반등 추격 추가는 자제",
+    "if_down": "52주 저점(124.5달러) 이탈 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {"label": "지지", "price": 124.5, "basis": "52주 저점"},
+     {"label": "저항", "price": 157.08, "basis": "20일선"},
+     {"label": "목표", "price": 235.0, "basis": "증권사 목표가 중간값"}
+    ],
+    "risk": "10-Q 공시에서 회계·수출통제 관련 중대 위험이 확인되는 경우"
+   },
+   "sources": [
+    {"title": "Nvidia leads AI sell-off as QQQ falls 2.6% on filing delay report", "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"},
+    {"title": "Nvidia, Oracle And Other Tech Stocks Fall Sharply Amid Poor Jobs Report", "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/"},
+    {"title": "Nvidia CFO says 10-Q delayed for more diligence", "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"}
+   ]
+  },
+  "GOOGL": {
+   "headline": "AI주 약세 동조, -2.2%",
+   "move_reasons": ["뚜렷한 개별 이슈 없음(AI·빅테크 매도 연동)", "나스닥 -2.4%, 기술주 전반 약세", "전일 급등 후 차익 매물 가능성"],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "20일선 부근에서 지지 여부를 시험하는 구간. FOMC와 AI 투자심리가 방향을 정할 전망.",
+    "key_events": ["12/10(목) 04:00 FOMC 결정(한국시간)"],
+    "watch_points": ["20일선(285달러) 지지 여부", "AI 수익성 논란이 빅테크로 번지는지", "FTC 학교 AI 번들링 조사 진행"]
+   },
+   "analyst_take": "최근 한 달 사이 market.json에 잡힌 주요 목표가 변경은 없음. 매수 53명·중립 6명으로 컨센서스는 우호적이며 평균 목표가 약 394달러임.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+    "status": "이상 없음",
+    "threats": [
+     {"issue": "학교 AI 번들링 반독점 조사 요구(FTC 검토)", "type": "규제", "severity": "낮음", "new": false, "url": "https://www.newsminimalist.com/articles/alphabet-shares-fall-26percent-as-us-lawsuits-and-antitrust-probes-target-googles-ai-in-schools-e693ced2"}
+    ],
+    "verdict": "새로운 위협 이슈 없음, 기존 규제 이슈만 지속"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "20일선 지지 확인하며 보유 유지",
+    "if_up": "50일선(311달러) 회복 시 → 비중 유지, 추가는 분할로 검토",
+    "if_down": "52주 저점(262.7달러) 이탈 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {"label": "지지", "price": 262.73, "basis": "52주 저점"},
+     {"label": "저항", "price": 311.35, "basis": "50일선"},
+     {"label": "목표", "price": 394.39, "basis": "증권사 평균 목표가"}
+    ],
+    "risk": "AI 투자 수익성 논란이 빅테크 전반 밸류에이션 하락으로 번질 경우"
+   },
+   "sources": [
+    {"title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2%", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/"}
+   ]
+  },
+  "MU": {
+   "headline": "AI 반도체 동반 급락 -4.5%",
+   "move_reasons": ["엔비디아·AMD 급락에 SOX -6.4% 동반 하락", "OpenAI 매출 부진 보도로 AI 수요 의구심", "뚜렷한 개별 이슈 없음(섹터 연동)"],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "주간 +12% 반등 후 조정 구간. 12/18 실적을 앞두고 반도체 심리에 연동돼 변동성 클 전망.",
+    "key_events": ["12/18(금) 마이크론 실적 발표 예정", "12/10(목) 04:00 FOMC 결정(한국시간)"],
+    "watch_points": ["20일선(709달러) 지지 여부", "SOX 지수 반등 여부", "실적 전 HBM·DRAM 가격 코멘트"]
+   },
+   "analyst_take": "market.json 기준 최근 주요 증권사 목표가 변경은 없음. 매수 45명 중심이며 평균 목표가 약 1,500달러로 현재가 대비 여력이 큼.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "HBM·첨단 DRAM 공정 기술력과 3사 과점 구조",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "실적 전 변동성 감안해 보유 유지",
+    "if_up": "200일선(785달러) 회복 시 → 실적 전 비중 유지, 추격 추가는 자제",
+    "if_down": "20일선(709달러) 이탈 시 → 실적 전 비중 일부 조절로 리스크 관리 검토",
+    "levels": [
+     {"label": "지지", "price": 708.67, "basis": "20일선"},
+     {"label": "저항", "price": 785.49, "basis": "200일선"},
+     {"label": "목표", "price": 1499.69, "basis": "증권사 평균 목표가"}
+    ],
+    "risk": "AI 투자 둔화 우려가 실적 가이던스에서 확인될 경우"
+   },
+   "sources": [
+    {"title": "Nvidia leads AI sell-off as QQQ falls 2.6% on filing delay report", "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"},
+    {"title": "The Closing Bell: Sharp drops for Nvidia and other AI stocks", "url": "https://www.cmg-plus.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"}
+   ]
+  },
+  "BE": {
+   "headline": "급등 후 AI 인프라주 -5.1%",
+   "move_reasons": ["뚜렷한 개별 이슈 없음(AI 인프라 매도 연동)", "주간 +32% 급등 후 차익 실현 매물", "AI 수익성 의구심에 데이터센터 관련주 약세"]
+   ,
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "급등 폭이 커 50일선·200일선 부근 저항을 시험할 전망. AI 투자 심리에 따라 변동성이 클 것임.",
+    "key_events": ["12/10(목) 04:00 FOMC 결정(한국시간)"],
+    "watch_points": ["50일선(220달러) 회복 여부", "20일선(186달러) 지지 여부", "AI 데이터센터 투자 관련 뉴스"]
+   },
+   "analyst_take": "11/9 RBC가 Outperform과 목표가 335달러를 유지함. 평균 목표가 약 279달러로 현재가 대비 여력이 있으나 매수 17명·중립 10명으로 의견이 갈림.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "고체산화물 연료전지(SOFC) 기술과 데이터센터 현지발전 납품 실적",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "급등 부담, 20일선 지지 확인하며 유지",
+    "if_up": "50일선(220달러)·200일선(226달러) 회복 시 → 비중 유지, 추격 추가는 자제",
+    "if_down": "20일선(186달러) 이탈 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {"label": "지지", "price": 185.84, "basis": "20일선"},
+     {"label": "저항", "price": 220.11, "basis": "50일선"},
+     {"label": "목표", "price": 278.73, "basis": "증권사 평균 목표가"}
+    ],
+    "risk": "단기 급등분이 AI 투자 둔화 우려로 빠르게 반납될 경우"
+   },
+   "sources": [
+    {"title": "The Closing Bell: Sharp drops for Nvidia and other AI stocks", "url": "https://www.cmg-plus.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"}
+   ]
+  },
+  "PANW": {
+   "headline": "사이버보안 강세, 고점 근접",
+   "move_reasons": ["AI 매도 속 보안·소프트웨어 선별 매수 지속", "보안주 동반 강세(SentinelOne +20%, Fortinet +8%)", "11/30 +10% 급등 후 모멘텀 이어짐"],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "52주 고점 코앞이라 돌파·되돌림 모두 가능한 구간. 보안주 강세가 이어지는지가 관건임.",
+    "key_events": ["12/10(목) 04:00 FOMC 결정(한국시간)"],
+    "watch_points": ["52주 고점(474달러) 돌파 여부", "보안주 동반 강세 지속 여부", "낮은 영업이익 전환율(실적 논점)"]
+   },
+   "analyst_take": "11/12 제프리스가 Buy 유지하며 목표가를 450에서 400달러로 낮춤. 평균 목표가(약 415달러)가 현재가보다 낮아 주가가 목표가를 앞서 있음.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "급등 후 고점권, 눌림 확인 후 판단",
+    "if_up": "52주 고점(474달러) 돌파 후 안착 시 → 소액 분할 진입을 검토하되 추격은 자제",
+    "if_down": "20일선(359달러) 부근까지 눌릴 경우 → 지지 확인 후 분할 진입 검토",
+    "levels": [
+     {"label": "지지", "price": 359.24, "basis": "20일선"},
+     {"label": "저항", "price": 474.29, "basis": "52주 고점"},
+     {"label": "목표", "price": 415.13, "basis": "증권사 평균 목표가(현재가 하회)"}
+    ],
+    "risk": "보안주 강세가 꺾이며 단기 급등분이 되돌려지는 경우"
+   },
+   "sources": [
+    {"title": "Why Did Palo Alto Networks Stock Jump?", "url": "https://www.trefis.com/stock/panw/articles/630112/why-did-palo-alto-networks-stock-jump-2/2026-12-01"},
+    {"title": "Nvidia leads AI sell-off as QQQ falls 2.6% on filing delay report", "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"}
+   ]
+  }
+ },
+ "strategy_summary": {
+  "overview": "AI 수익성 의구심과 NVDA 공시 불확실성으로 변동성이 큰 만큼 보유 종목은 지지선 확인 중심의 방어적 유지가 무난함. 관심 종목 PANW는 급등 직후라 눌림 확인 전까지 관망임.",
+  "focus": ["NVDA 10-Q 제출 여부와 52주 저점(124.5달러) 방어", "12/10(목) 04:00 FOMC 결정과 금리 경로", "MU 12/18 실적 앞둔 SOX 반등 여부"]
+ },
+ "news": {
+  "market_wrap": "AI 관련주 급락으로 S&P500 -1.5%, 나스닥 -2.4% 마감하며 주간 상승분을 반납함. 반도체지수 -6.4%, VIX 21.7로 상승했고 10년물은 5.02%로 소폭 하락함.",
+  "mood": "위험회피",
+  "top_news": [
+   {"rank": 1, "title": "엔비디아 10-Q 제출 지연 보도", "summary": "Semafor 보도로 엔비디아가 분기보고서 제출 시한을 넘길 전망이라는 소식에 -7.8% 하락함. 청문회 직후 중국 유출 논란까지 겹침.", "impact": "하락", "affects": "NASDAQ", "why": "시총 최상위 종목 급락과 AI 반도체 동반 매도가 지수를 직접 끌어내림", "source": "Unusual Whales", "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"},
+   {"rank": 2, "title": "OpenAI 4분기 매출 목표 미달 보도", "summary": "WSJ는 OpenAI가 내부 4분기 매출 목표에 못 미친다고 전함. 오라클 3년 만의 저점, 코어위브 -12% 등 AI 인프라주가 급락함.", "impact": "하락", "affects": "NASDAQ", "why": "AI 투자 수익성 의구심이 반도체·데이터센터 관련주 밸류에이션을 압박", "source": "Forbes", "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/"},
+   {"rank": 3, "title": "11월 고용 -6천명, 실업률 4.0%", "summary": "비농업 고용이 예상(+9만)과 달리 6천 명 감소함. 다음 주 FOMC에서 금리 인상이 폭넓게 예상되나 큰 폭 인상 베팅은 줄어듦.", "impact": "혼조", "affects": "둘다", "why": "경기 둔화 우려와 긴축 완화 기대가 엇갈려 금리·성장주에 영향", "source": "AP", "url": "https://www.cmg-plus.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"},
+   {"rank": 4, "title": "12/8~9 FOMC 금리 인상 경계", "summary": "연준이 인플레이션 대응으로 이번 회의에서 인상할 것이라는 시각이 우세함. 10년물은 5.01%로 높은 수준을 유지함.", "impact": "하락", "affects": "둘다", "why": "고금리 장기화는 기술주 할인율을 높여 지수 상단을 제약", "source": "AP", "url": "https://www.cmg-plus.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"},
+   {"rank": 5, "title": "AI 매도 속 보안·소프트웨어 강세", "summary": "센티넬원 +20%, 포티넷 +8.3% 등 일부 소프트웨어가 급등하며 업종 내 순환매가 나타남. 헬스케어·부동산·필수소비재도 상승함.", "impact": "혼조", "affects": "S&P500", "why": "방어·선별 섹터 강세가 S&P500 낙폭을 나스닥보다 줄여줌", "source": "Unusual Whales", "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"}
+  ],
+  "tonight": ["12/5(토) 미국 증시 주말 휴장, 주요 지표 발표 없음(NVDA 10-Q 제출 등 공시 소식 주시)", "12/7(월) 23:30 다음 주 미국장 개장, 금요일 AI 급락 후 반응이 첫 관전 포인트", "12/10(목) 04:00 FOMC 금리 결정(12/9 현지), 04:30경 기자회견", "12/18(금) 마이크론 실적 발표 예정(한국시간 12/19 새벽 확인)"]
+ }
+}
