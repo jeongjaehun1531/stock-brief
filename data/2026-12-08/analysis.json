@@ -1,0 +1,460 @@
+{
+ "meta": {
+  "mode": "daily",
+  "model": "sonnet",
+  "session_date": "2026-12-07",
+  "notes": "12/7 당일 기사 확인 후 보강함(Fool·Chip Dispatch 제목·Yahoo·VistaP·The Inference·JournalArta 기반). GOOGL 상승·PANW 하락 이유는 추가 검색에도 확인 못함. NVDA 10-Q가 12/7 공시됐는지 법정 기한(12/9)인지 기사 표현이 엇갈려 '지연된 10-Q 공시'로 표현함. Citi NVDA 목표가 190(전 240)은 Fool 기준이며 market.json 과 수치 상이할 수 있음. BE Jefferies 227달러는 기사 인용(유지). 오라클 실적일은 기사상 12/14. 일정은 Finviz·VistaP 기준. 누적 웹검색 12회(1회 프록시 오류), WebFetch 8회."
+ },
+ "tickers": {
+  "NVDA": {
+   "headline": "10-Q 지연·내부통제 결함 -5.7%",
+   "move_reasons": [
+    "지연된 10-Q 공시에서 중대한 내부통제 결함 확인(재작성은 불필요 언급)",
+    "황 CEO 중국 관련 논란에 수출통제·의회 조사 우려",
+    "시티 목표가 240→190달러 하향, AI 지출 우려로 SOX 급락"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "부정",
+    "summary": "10-Q 공시 후에도 거버넌스·수출통제 불확실성이 남아 약세 흐름이 이어질 전망. 월간 -28%로 낙폭이 커 기술적 반등 여지는 있으나 FOMC·CPI 전 변동성 큼.",
+    "key_events": [
+     "12/9(수) 10-Q 법정 기한(제출 상세 확인 필요)",
+     "12/10(목) 04:00 FOMC 결정",
+     "12/10(목) 22:30 CPI",
+     "12/10(목) 아침 브로드컴 실적 반응"
+    ],
+    "watch_points": [
+     "10-Q 제출 및 내부통제 결함 상세",
+     "52주 저점(124.5달러) 방어 여부",
+     "황 CEO 조사 진행 상황"
+    ]
+   },
+   "analyst_take": "컨센서스는 매수 49·보유 12·매도 2, 평균 목표가 약 238달러임. 12/7 시티가 거버넌스·수출통제 우려로 목표가를 240→190달러로 낮췄고, 11/12에는 BMO·골드만·RBC도 하향했음.",
+   "extra_actions": [
+    {
+     "date": "12/07",
+     "firm": "Citigroup",
+     "rating": "Buy",
+     "target": 190,
+     "prior_target": 240,
+     "note": "거버넌스·수출통제 우려"
+    }
+   ],
+   "moat_watch": {
+    "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "내부통제 중대 결함 공시·10-Q 12/9로 연기",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+     },
+     {
+      "issue": "황 CEO 이사회 조사·대만 출하 수출규정 점검",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+     },
+     {
+      "issue": "의회 中 칩 우회 유출 조사·황 증언",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/"
+     }
+    ],
+    "verdict": "신규 위협은 없으나 기존 지배구조·공시 리스크(10-Q·CEO 조사)는 진행 중이라 경계 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "악재 해소 전 추격 매수 자제",
+    "if_up": "20일선(154달러) 회복 시 → 비중 유지, 10-Q 제출 확인 후 추가 여부 판단",
+    "if_down": "52주 저점(124.5달러) 이탈 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 124.5,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 154.29,
+      "basis": "20일선"
+     },
+     {
+      "label": "목표",
+      "price": 230.0,
+      "basis": "증권사 목표가 중간값"
+     }
+    ],
+    "risk": "수출통제 강화나 조사 확대 시 하락이 이어질 수 있음"
+   },
+   "sources": [
+    {
+     "title": "Stock Market Today: Nvidia falls after delayed 10-Q (Motley Fool)",
+     "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses"
+    },
+    {
+     "title": "Chip stocks fall 4% as Nvidia slides 5.7% (Chip Dispatch)",
+     "url": "https://chipdispatch.com/articles/chip-stocks-fall-4-as-nvidia-slides-5-7-on-delayed-10-q"
+    },
+    {
+     "title": "Why Nvidia Stock Just Dropped Again (Motley Fool)",
+     "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/"
+    }
+   ]
+  },
+  "GOOGL": {
+   "headline": "AI 약세장 속 +0.8% 선방",
+   "move_reasons": [
+    "뚜렷한 개별 이슈 없음(상승 이유 기사 확인 못함)",
+    "나스닥 -1.5% 약세 속 상대적 방어",
+    "NVDA 등 AI 하드웨어에서 빅테크로 자금 이동 가능성(추정)"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "FOMC·CPI 등 매크로와 AI 심리에 연동될 전망. 20일선 부근에서 횡보 중이라 방향성은 이벤트 이후 확인 필요.",
+    "key_events": [
+     "12/10(목) 04:00 FOMC 결정",
+     "12/10(목) 22:30 CPI"
+    ],
+    "watch_points": [
+     "20일선(285달러) 지지 여부",
+     "금리 5% 안착 여부"
+    ]
+   },
+   "analyst_take": "컨센서스는 매수 53·보유 6·매도 0, 평균 목표가 약 394달러임. 이번 기간 신규 목표가 변경은 확인 못함.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "20일선 지키는 한 보유",
+    "if_up": "50일선(310달러) 돌파 시 → 비중 유지, 추격 추가는 자제",
+    "if_down": "52주 저점(262.7달러) 이탈 시 → 비중 일부 축소 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 262.73,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 310.23,
+      "basis": "50일선"
+     },
+     {
+      "label": "목표",
+      "price": 390.0,
+      "basis": "증권사 목표가 중간값"
+     }
+    ],
+    "risk": "AI 투자 심리 악화가 빅테크 전반으로 번질 경우"
+   },
+   "sources": [
+    {
+     "title": "Daily market summary Dec 7 (VistaP Global)",
+     "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+    }
+   ]
+  },
+  "MU": {
+   "headline": "번스타인 하향·반도체 급락 -6.7%",
+   "move_reasons": [
+    "번스타인 중립 하향·목표가 1,300→760달러",
+    "중국 클라우드 주문 축소 우려(수출통제 강화)",
+    "NVDA 공시 악재로 SOX 급락, SK하이닉스도 -5%"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "브로드컴 실적(12/9 장 마감 후)과 FOMC·CPI가 AI 반도체 심리의 단서가 될 전망. 실적(12/18)을 앞둔 변동성 구간임.",
+    "key_events": [
+     "12/9(수) 장 마감 후 브로드컴 실적",
+     "12/10(목) 04:00 FOMC 결정",
+     "12/10(목) 22:30 CPI",
+     "12/18(금) 마이크론 실적"
+    ],
+    "watch_points": [
+     "브로드컴 AI 매출 가이던스",
+     "20일선(708달러) 회복 여부"
+    ]
+   },
+   "analyst_take": "컨센서스는 매수 44·보유 5·매도 0, 평균 목표가 약 1,481달러이나 12/7 번스타인이 중립으로 하향하며 목표가를 대폭 낮춤. 중국 수요 약화 우려가 핵심 논리임.",
+   "extra_actions": [
+    {
+     "date": "12/07",
+     "firm": "Bernstein",
+     "rating": "Market Perform",
+     "target": 760,
+     "prior_target": 1300,
+     "note": "중국 클라우드 주문 축소"
+    }
+   ],
+   "moat_watch": {
+    "moat": "HBM·첨단 DRAM 공정 기술력과 3사 과점 구조",
+    "status": "주의",
+    "threats": [
+     {
+      "issue": "중국 클라우드 주문 축소 우려(수출통제)",
+      "type": "고객이탈",
+      "severity": "중간",
+      "new": true,
+      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+     }
+    ],
+    "verdict": "과점 구조 훼손 신호는 아니나 중국 수요 약화 우려가 새로 제기돼 주의"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "실적 전 변동성 감안해 보유",
+    "if_up": "20일선(708달러) 회복 시 → 실적(12/18) 전 비중 유지, 추격 추가는 자제",
+    "if_down": "실적(12/18) 전 추가 하향이나 AI 반도체 약세가 이어지면 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "저항",
+      "price": 708.08,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 786.74,
+      "basis": "200일선"
+     },
+     {
+      "label": "목표",
+      "price": 1481.02,
+      "basis": "증권사 목표가 평균"
+     }
+    ],
+    "risk": "중국 수요 약화와 AI 투자 둔화 우려가 겹칠 경우 하락 확대"
+   },
+   "sources": [
+    {
+     "title": "Nvidia leads chip stocks lower, Micron gets a downgrade (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+    },
+    {
+     "title": "Chip stocks slide as Micron downgrade and Nvidia filing delay deepen sell-off",
+     "url": "https://tldrdailynews.com/news/business/business/chip-stocks-slide-as-micron-downgrade-and-nvidia-filing-delay-deepen-sector-sell-off-xxbtzff3rw"
+    }
+   ]
+  },
+  "BE": {
+   "headline": "BI 투자전망 하향·SpaceX 의구심 -9.4%",
+   "move_reasons": [
+    "블룸버그 인텔리전스, 2027~30 네오클라우드 투자 전망 40% 하향",
+    "SpaceX 4.3GW 건이 허가신청 단계일 뿐이라는 의구심",
+    "5일 급등 후 밸류에이션 부담(모닝스타 '완벽 반영' 평가)"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "AI 데이터센터 투자 전망 하향과 SpaceX 건 검증이 변수임. 오라클 실적(12/14)이 납품 수요 확인 포인트이며 취소된 주문은 없는 것으로 보도됨.",
+    "key_events": [
+     "12/10(목) 04:00 FOMC 결정",
+     "12/10(목) 22:30 CPI",
+     "12/14(월) 오라클 실적(1.2GW 계약 관련)"
+    ],
+    "watch_points": [
+     "20일선(187달러) 지지",
+     "AI 데이터센터 발주 뉴스"
+    ]
+   },
+   "analyst_take": "컨센서스는 매수 17·보유 10·매도 2, 평균 목표가 약 279달러임. 모닝스타는 적정가치 102달러로 현 주가의 절반 미만으로 평가했고 제프리스는 목표가 227달러를 유지함.",
+   "extra_actions": [
+    {
+     "date": "12/07",
+     "firm": "Jefferies",
+     "rating": "유지",
+     "target": 227,
+     "prior_target": 227,
+     "note": "목표가 유지"
+    }
+   ],
+   "moat_watch": {
+    "moat": "고체산화물 연료전지(SOFC) 기술과 데이터센터 현지발전 납품 실적",
+    "status": "주의",
+    "threats": [
+     {
+      "issue": "SpaceX 4.3GW 건, 허가신청 단계로 확정 아님",
+      "type": "기타",
+      "severity": "낮음",
+      "new": true,
+      "url": "https://journalarta.com/en/2026/12/07/bloom-energy-stock-slides-spacex-doubts-valuation-call/"
+     },
+     {
+      "issue": "BI, AI 데이터센터 투자 전망 40% 하향",
+      "type": "기타",
+      "severity": "중간",
+      "new": true,
+      "url": "https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion"
+     }
+    ],
+    "verdict": "기술 우위 훼손은 아니나 수요 전망 하향과 대형 수주 불확실성이 새로 제기돼 주의"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "변동성 크나 20일선 확인",
+    "if_up": "50일선(218달러) 회복 시 → 비중 유지, 추격 추가는 자제",
+    "if_down": "20일선(187달러) 이탈 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 186.94,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 218.24,
+      "basis": "50일선"
+     },
+     {
+      "label": "목표",
+      "price": 290.5,
+      "basis": "증권사 목표가 중간값"
+     }
+    ],
+    "risk": "AI 투자 전망 하향과 SpaceX 건 불발 시 고평가 부담 확대"
+   },
+   "sources": [
+    {
+     "title": "Bloom Energy fell 9% as Bloomberg Intelligence cuts AI data center spending 40%",
+     "url": "https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion"
+    },
+    {
+     "title": "Bloom Energy stock slides on SpaceX doubts, valuation call",
+     "url": "https://journalarta.com/en/2026/12/07/bloom-energy-stock-slides-spacex-doubts-valuation-call/"
+    }
+   ]
+  },
+  "PANW": {
+   "headline": "급등 후 숨고르기 -2.5%",
+   "move_reasons": [
+    "최근 한 달 +45% 급등 뒤 차익실현",
+    "나스닥 -1.5% 약세 연동",
+    "뚜렷한 개별 이슈 없음(당일 기사 확인 못함)"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "52주 고점(476달러) 부근이라 매크로 이벤트에 따른 변동성 확대 가능성 있음. 이번 주 실적은 없음.",
+    "key_events": [
+     "12/10(목) 04:00 FOMC 결정",
+     "12/10(목) 22:30 CPI"
+    ],
+    "watch_points": [
+     "52주 고점 돌파 여부",
+     "금리 5% 안착 여부"
+    ]
+   },
+   "analyst_take": "컨센서스는 매수 44·보유 9·매도 2, 평균 목표가 약 416달러로 현재가보다 낮음. 11/12 제프리스는 목표가를 450→400달러로 낮췄음.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "급등 후 눌림 확인",
+    "if_up": "52주 고점(476달러) 돌파 시 → 추격보다 눌림 확인 후 분할 진입 검토",
+    "if_down": "20일선(366달러) 부근까지 조정 시 → 분할 진입 검토 구간으로 재평가",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 366.3,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 476.0,
+      "basis": "52주 고점"
+     }
+    ],
+    "risk": "현재가가 증권사 평균 목표가를 웃돌아 밸류에이션 부담이 큼"
+   },
+   "sources": []
+  }
+ },
+ "strategy_summary": {
+  "overview": "AI·반도체 급락으로 위험회피가 짙어 보유 종목은 추격 매수보다 지지 레벨 확인 중심의 보수적 대응이 적절함. 12/10 FOMC·CPI 전까지 변동성이 클 전망이며 최종 판단은 투자자 몫임.",
+  "focus": [
+   "NVDA 10-Q 후속(12/9 기한)·수출통제 및 52주 저점 124.5달러",
+   "12/10 04:00 FOMC·22:30 CPI와 브로드컴 실적",
+   "MU 번스타인 하향 후 12/18 실적 전 흐름"
+  ]
+ },
+ "news": {
+  "market_wrap": "S&P500 -1.0%, 나스닥 -1.5%, SOX -4.0%로 테슬라·스페이스X 합병 논의 종료(테슬라 -10%대)와 엔비디아 공시 악재가 겹침. VIX는 23으로 7% 상승, 10년물 5.0%이며 나스닥·NYSE 23시간 거래가 시작됨.",
+  "mood": "위험회피",
+  "top_news": [
+   {
+    "rank": 1,
+    "title": "엔비디아 10-Q 내부통제 결함 공시",
+    "summary": "지연된 10-Q에서 중대한 내부통제 결함을 밝혔고 재작성은 필요 없다고 언급함. NVDA -5.7%, 시티는 목표가를 190달러로 낮춤.",
+    "impact": "하락",
+    "affects": "NASDAQ",
+    "why": "최대 시총 종목의 공시·수출통제 리스크가 나스닥과 반도체 심리를 누름",
+    "source": "Motley Fool",
+    "url": "https://fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses"
+   },
+   {
+    "rank": 2,
+    "title": "마이크론 하향·반도체 SOX -4%",
+    "summary": "번스타인이 마이크론을 중립으로 낮추고 목표가를 760달러로 제시함. AMD·인텔·SK하이닉스도 5% 안팎 하락함.",
+    "impact": "하락",
+    "affects": "NASDAQ",
+    "why": "반도체 비중이 큰 나스닥 지수를 직접 끌어내림",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+   },
+   {
+    "rank": 3,
+    "title": "테슬라·스페이스X 합병 논의 종료",
+    "summary": "합병 논의가 끝나며 테슬라가 10% 넘게 급락함.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "테슬라 대형주 급락이 지수 하락폭을 키움",
+    "source": "VistaP Global",
+    "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+   },
+   {
+    "rank": 4,
+    "title": "FOMC 12/10 04:00·CPI 22:30",
+    "summary": "25bp 인상(3.75~4.00%→4.00~4.25%) 전망이 우세하며 CPI는 FOMC 직후 발표됨.",
+    "impact": "혼조",
+    "affects": "둘다",
+    "why": "매파적 점도표나 CPI 상회는 성장주 부담과 금리 5% 상회 요인",
+    "source": "VistaP Global",
+    "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+   },
+   {
+    "rank": 5,
+    "title": "BI, AI 데이터센터 투자 40% 하향",
+    "summary": "블룸버그 인텔리전스가 2027~30 네오클라우드 투자 전망을 7,548억 달러로 낮춤. 높은 금리와 신용 악화가 이유임.",
+    "impact": "하락",
+    "affects": "NASDAQ",
+    "why": "AI 인프라 수요 둔화 우려가 반도체·전력 관련주 심리를 압박",
+    "source": "The Inference",
+    "url": "https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion"
+   }
+  ],
+  "tonight": [
+   "오늘 밤 23:30 미국 정규장 개장(전일 AI 급락 후 반응 주시)",
+   "23시간 거래 시행(21:00~04:00 ET 야간장) 첫 주, 변동성 주의",
+   "12/8(화) 22:30경 미 무역수지, FOMC 1일차 시작(일정 잠정)",
+   "12/10(목) 04:00 FOMC 결정",
+   "12/10(목) 22:30 미 11월 CPI"
+  ]
+ }
+}
