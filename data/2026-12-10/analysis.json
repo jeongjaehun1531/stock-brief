@@ -1,0 +1,431 @@
+{
+ "meta": {
+  "mode": "daily",
+  "model": "sonnet",
+  "session_date": "2026-12-09",
+  "notes": "12/9 마감 기사(Fool·VistaP·Chip Dispatch·Company Chronicle) 확인. GOOGL·BE·PANW 개별 원인은 기사에서 확인 못해 추정으로 표기. 마이크론 +11%는 CHIPS법 자사주 제한 만료 기대(회사 확정 발표 아님). 마이크론 실적일은 기사 12/17 vs market.json 12/18(한국시간 차이 가능). 10년물 금리는 기사별 4.92~5.01%로 엇갈려 수치 미기재. 브로드컴 실적 후 시간외 주가 반응·아도비 상세는 미확인. NVDA 10-Q는 장마감까지 EDGAR 미게시 보도. 해자 위협은 12/9 분석과 동일해 모두 new:false. 웹검색 12회, WebFetch 8회"
+ },
+ "tickers": {
+  "NVDA": {
+   "headline": "반도체 반등 속 +2.3%, 10-Q 불확실",
+   "move_reasons": [
+    "반도체 업종 반등(SOXX 약 +3%) 연동",
+    "Fed 인상 후 낙폭 만회, 저가 매수 유입",
+    "10-Q는 장 마감까지 공시 확인 안 됨"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "반등했으나 20일선(150달러) 아래이며 10-Q 지연·CEO 조사 불확실성이 남음. 오늘 밤 CPI 결과에 따라 반도체 변동성 확대 가능.",
+    "key_events": [
+     "12/10(목) 22:30 11월 CPI",
+     "10-Q 공시 여부(지연 중)"
+    ],
+    "watch_points": [
+     "10-Q 제출 및 내부통제 결함 내용",
+     "CPI 후 금리 반응"
+    ]
+   },
+   "analyst_take": "11/12 이후 BMO·골드만·씨티·RBC가 목표가를 낮췄으나 평균 목표가는 약 237달러로 현재가 대비 여전히 높음. 투자의견은 매수 50·중립 12·매도 2로 매수 우위.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "내부통제 중대 결함 공시·10-Q 12/9로 연기",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+     },
+     {
+      "issue": "황 CEO 이사회 조사·대만 출하 수출규정 점검",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+     },
+     {
+      "issue": "의회 中 칩 우회 유출 조사·황 증언",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://www.ewn.co.za/2026/12/04/how-the-nvidia-scandal-exposes-chinese-access-to-us-chips"
+     }
+    ],
+    "verdict": "경쟁 구조 훼손 신호는 없으나 지배구조·공시 리스크는 진행 중이라 경계 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "공시 확인 전 비중 유지, 추가 매수 보류",
+    "if_up": "20일선(150달러) 회복 시 → 비중 유지, 10-Q 확인 전 추격 추가는 자제",
+    "if_down": "52주 저점(124.5달러) 이탈 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 124.5,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 150.05,
+      "basis": "20일선"
+     }
+    ],
+    "risk": "10-Q 지연이 회계·지배구조 문제로 번질 경우"
+   },
+   "sources": [
+    {
+     "title": "Chip Dispatch - Micron jumps 11% as Fed hike fails to sink stocks",
+     "url": "https://chipdispatch.com/articles/micron-jumps-11-as-fed-hike-fails-to-sink-stocks"
+    },
+    {
+     "title": "VistaP Global 12/9 마감",
+     "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+    },
+    {
+     "title": "Motley Fool Stock Market Today Dec. 9",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+    }
+   ]
+  },
+  "GOOGL": {
+   "headline": "-0.7%, 반도체 쏠림 속 소폭 약세",
+   "move_reasons": [
+    "뚜렷한 개별 이슈 확인 못함",
+    "반도체로 자금 이동, 빅테크 상대 부진",
+    "MSFT -4%(EU 규제) 등 빅테크 약세 분위기"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "20일선(285달러) 바로 아래에서 횡보 중. 별도 일정은 없어 CPI·금리 흐름이 방향을 좌우할 전망.",
+    "key_events": [
+     "12/10(목) 22:30 11월 CPI",
+     "12/11(금) 나스닥100 재편 결과 발표"
+    ],
+    "watch_points": [
+     "20일선(285달러) 회복 여부",
+     "EU 등 빅테크 규제 뉴스"
+    ]
+   },
+   "analyst_take": "최근 1개월 market.json 상 주요 목표가 변경 없음. 평균 목표가 약 393달러로 현재가 대비 여력이 크고 매수 53·중립 7·매도 0.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "방어적 흐름, 20일선 회복 확인",
+    "if_up": "20일선(285달러) 안착 시 → 비중 유지, 50일선(308달러) 접근 여부 점검",
+    "if_down": "52주 저점(262.7달러) 이탈 시 → 비중 축소 여부 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 262.73,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 285.01,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 307.9,
+      "basis": "50일선"
+     }
+    ],
+    "risk": "금리 인상 지속 우려로 대형 성장주 밸류에이션 재조정"
+   },
+   "sources": [
+    {
+     "title": "VistaP Global 12/9 마감",
+     "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+    },
+    {
+     "title": "Motley Fool Stock Market Today Dec. 9",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+    }
+   ]
+  },
+  "MU": {
+   "headline": "자사주 매입 제한 해제로 +11%",
+   "move_reasons": [
+    "CHIPS법 자사주 제한 12/9 만료, 매입 기대",
+    "이사회 매입 한도 350억달러 초과로 확대 보도",
+    "반도체 업종 동반 강세(SOXX 약 +3.5%)"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "긍정",
+    "summary": "매입 기대와 실적 기대가 겹치며 반등했으나 200일선(790달러) 아래임. 12/17 실적 전까지 변동성 클 전망.",
+    "key_events": [
+     "12/10(목) 22:30 11월 CPI",
+     "12/17(목) 미국 마감 후 실적(한국 12/18, 시세 데이터상 12/18)"
+    ],
+    "watch_points": [
+     "실제 자사주 매입 집행 규모",
+     "실적 전 HBM·DRAM 가격 코멘트"
+    ]
+   },
+   "analyst_take": "12/3 골드만삭스가 매수로 상향(2027년까지 메모리 수급 우호, Trefis 보도)했고 평균 목표가는 약 1,451달러로 현재가의 약 2배. 매수 44·중립 5·매도 0.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "HBM·첨단 DRAM 공정 기술력과 3사 과점 구조",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "중국 클라우드 주문 축소 우려(수출통제)",
+      "type": "고객이탈",
+      "severity": "중간",
+      "new": false,
+      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+     }
+    ],
+    "verdict": "신규 위협은 없으나 기존 중국 수요 약화 우려가 이어져 경계 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "급등 후 실적 전 비중 점검",
+    "if_up": "200일선(790달러) 돌파 시 → 비중 유지, 실적 전 추격 추가는 자제",
+    "if_down": "20일선(705달러) 이탈 시 → 실적 전 비중 일부 축소 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 705.37,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 789.57,
+      "basis": "200일선"
+     },
+     {
+      "label": "저항",
+      "price": 832.91,
+      "basis": "50일선"
+     }
+    ],
+    "risk": "자사주 매입이 확정 발표가 아니라 기대에 기댄 급등이라 되돌림 가능"
+   },
+   "sources": [
+    {
+     "title": "Chip Dispatch - Micron jumps 11%",
+     "url": "https://chipdispatch.com/articles/micron-jumps-11-as-fed-hike-fails-to-sink-stocks"
+    },
+    {
+     "title": "VistaP Global 12/9 마감",
+     "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+    },
+    {
+     "title": "Trefis - Why did Micron stock jump on Thursday",
+     "url": "https://www.trefis.com/stock/mu/articles/631468/why-did-micron-stock-jump-on-thursday/2026-12-04"
+    }
+   ]
+  },
+  "BE": {
+   "headline": "+2.6%, 낙폭 일부 만회",
+   "move_reasons": [
+    "뚜렷한 개별 이슈 확인 못함",
+    "최근 급락 후 기술적 반등",
+    "AI 인프라 관련주 동반 반등 분위기"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "주간 -14%로 급락한 뒤 20일선(187달러) 부근에서 반등 시도. 금리 인상 기조와 AI 투자 전망 하향 우려가 부담.",
+    "key_events": [
+     "12/10(목) 22:30 11월 CPI"
+    ],
+    "watch_points": [
+     "SpaceX 관련 공급계약 확정 여부",
+     "20일선(187달러) 지지 여부"
+    ]
+   },
+   "analyst_take": "11/9 RBC가 아웃퍼폼·목표가 335달러 유지. 평균 목표가 약 279달러로 현재가보다 높고 매수 17·중립 10·매도 2로 의견이 갈림.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "고체산화물 연료전지(SOFC) 기술과 데이터센터 현지발전 납품 실적",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "SpaceX 4.3GW 건, 허가신청 단계로 확정 아님",
+      "type": "기타",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://journalarta.com/en/2026/12/07/bloom-energy-stock-slides-spacex-doubts-valuation-call/"
+     },
+     {
+      "issue": "BI, AI 데이터센터 투자 전망 40% 하향",
+      "type": "기타",
+      "severity": "중간",
+      "new": false,
+      "url": "https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion"
+     }
+    ],
+    "verdict": "신규 위협은 없으나 기존 수요 전망 하향·수주 불확실성가 이어져 경계 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "변동성 큼, 20일선 지지 확인",
+    "if_up": "50일선(215달러) 회복 시 → 비중 유지, 추격 추가는 자제",
+    "if_down": "20일선(187달러) 이탈 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 187.09,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 214.81,
+      "basis": "50일선"
+     },
+     {
+      "label": "저항",
+      "price": 226.34,
+      "basis": "200일선"
+     }
+    ],
+    "risk": "AI 데이터센터 투자 전망 하향과 대형 수주 불확실성이 현실화될 경우"
+   },
+   "sources": [
+    {
+     "title": "VistaP Global 12/9 마감",
+     "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+    }
+   ]
+  },
+  "PANW": {
+   "headline": "-3.2%, 최근 급등 후 차익 실현",
+   "move_reasons": [
+    "뚜렷한 개별 이슈 확인 못함",
+    "한 달 +38% 급등 뒤 차익 실현 추정",
+    "자금이 반도체로 이동한 업종 흐름"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "주간 +12.7%, 월간 +37.8%로 단기 과열 구간. 52주 고점(481달러)과 가까워 CPI 결과에 따른 변동성에 유의.",
+    "key_events": [
+     "12/10(목) 22:30 11월 CPI"
+    ],
+    "watch_points": [
+     "52주 고점(481달러) 돌파 여부",
+     "20일선(380달러)과의 괴리 축소"
+    ]
+   },
+   "analyst_take": "11/12 Jefferies가 매수 유지, 목표가 450에서 400달러로 하향. 평균 목표가 약 419달러로 현재가보다 낮아 상승 여력은 제한적.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "과열 구간, 눌림 확인 후 접근",
+    "if_up": "52주 고점(481달러) 돌파 후 안착 시 → 분할 진입을 검토하되 추격은 자제",
+    "if_down": "20일선(380달러)까지 조정 시 → 지지 확인 후 분할 진입 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 379.79,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 481.24,
+      "basis": "52주 고점"
+     }
+    ],
+    "risk": "현재가가 증권사 평균 목표가(419달러)를 이미 넘어 밸류에이션 부담"
+   },
+   "sources": [
+    {
+     "title": "VistaP Global 12/9 마감",
+     "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+    },
+    {
+     "title": "Trefis - Why did Palo Alto stock jump",
+     "url": "https://www.trefis.com/stock/panw/articles/631461/why-did-palo-alto-stock-jump/2026-12-04"
+    }
+   ]
+  }
+ },
+ "strategy_summary": {
+  "overview": "Fed 인상·2027년 추가 인상 시사에도 지수는 보합 마감, 반도체만 강세인 쏠림 장세. 오늘 밤 CPI 전 급등 종목 추격보다 지지선 확인 위주 대응을 검토.",
+  "focus": [
+   "12/10 22:30 11월 CPI 결과와 금리 반응",
+   "MU 12/17 실적 전 변동성과 자사주 매입 실체",
+   "NVDA 10-Q 공시 여부"
+  ]
+ },
+ "news": {
+  "market_wrap": "Fed가 기준금리를 4.00~4.25%로 25bp 인상하고 2027년 추가 2회 인상을 시사해 S&P500이 장중 -1.4%까지 밀렸으나 보합(7,258)으로 회복. 나스닥은 +0.16%로 마감, 마이크론 +11% 등 반도체가 이끌었음.",
+  "mood": "중립",
+  "top_news": [
+   {
+    "rank": 1,
+    "title": "Fed 25bp 인상, 2027년 추가 인상 시사",
+    "summary": "기준금리 4.00~4.25%로 인상, 점도표상 2027년 2회 추가 인상. 장중 낙폭을 되돌리며 지수는 보합 마감.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "긴축 장기화 신호가 성장주 밸류에이션과 유동성에 부담.",
+    "source": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-flat-fed-hike-10-year-yield-4-92-percent-december-9-2026"
+   },
+   {
+    "rank": 2,
+    "title": "오늘 밤 11월 CPI 발표",
+    "summary": "12/10 8:30 ET(한국 22:30) 발표, 시장은 전년비 3.7% 안팎 예상. 예상 상회 시 추가 인상 우려 강화.",
+    "impact": "혼조",
+    "affects": "둘다",
+    "why": "인플레 결과가 금리 경로와 기술주 밸류에이션을 좌우.",
+    "source": "VistaP Global",
+    "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+   },
+   {
+    "rank": 3,
+    "title": "브로드컴 실적, AI 매출 급증",
+    "summary": "4분기 매출 354억달러(+97%), AI 반도체 매출 223억달러. 장 마감 후 발표로 시간외 반응은 미확인.",
+    "impact": "상승",
+    "affects": "NASDAQ",
+    "why": "AI 반도체 수요 확인이 반도체·AI 관련주 심리를 지지.",
+    "source": "Chip Dispatch",
+    "url": "https://chipdispatch.com/articles/micron-jumps-11-as-fed-hike-fails-to-sink-stocks"
+   },
+   {
+    "rank": 4,
+    "title": "반도체 급반등, 마이크론 +11%",
+    "summary": "CHIPS법 자사주 매입 제한 만료로 매입 기대가 커지며 SOXX 약 +3.5%. 회사 확정 발표는 없었음.",
+    "impact": "상승",
+    "affects": "NASDAQ",
+    "why": "반도체 비중이 큰 나스닥 상승을 견인.",
+    "source": "Chip Dispatch",
+    "url": "https://chipdispatch.com/articles/micron-jumps-11-as-fed-hike-fails-to-sink-stocks"
+   },
+   {
+    "rank": 5,
+    "title": "MSFT -4%, 아도비 하락",
+    "summary": "마이크로소프트는 EU의 Azure 게이트키퍼 지정 등으로 약 -4%, 아도비는 -5.6% 마감 후 시간외 추가 약세.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "대형 소프트웨어주 약세가 지수 상단을 제한.",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+   }
+  ],
+  "tonight": [
+   "22:30 미국 11월 소비자물가(CPI)",
+   "브로드컴·아도비 실적 후 시간외/개장 반응",
+   "12/11(금) 나스닥100 재편 결과 발표(장 마감 후)"
+  ]
+ }
+}
