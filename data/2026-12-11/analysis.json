@@ -1,0 +1,399 @@
+{
+ "meta": {
+  "mode": "daily",
+  "model": "sonnet",
+  "session_date": "2026-12-10",
+  "notes": "웹검색 12회(개선 패스 5회 추가), WebFetch 0회(web-fetch 서브에이전트 사용 불가). 12/10 당일 급락의 직접 원인을 확정한 기사를 찾지 못함: 종목별 개별 이슈는 '뚜렷한 개별 이슈 없음'으로 처리하고 AI·반도체 투매 연동으로 해석(추정). 뉴스 Top5 중 2~5위 기사는 12/4~12/7자로 당일 기사 아님, 일정 시각 미확인(연준·물가 일정 확인 못함). 마이크론 실적일 12/17은 기사 제목 기준(market.json은 12/18). 해자 위협은 신규 확인 못해 직전 이슈를 new:false로 유지. 개선 패스: 12/10 당일 종가 기사·12/11 아시아장·PPI·FOMC 일정·ORCL/AVGO/ADBE 반응을 검색했으나 12/10~12/11자 기사는 검색되지 않고 2025년 또는 12/4~12/7자만 나옴. 확인 안 된 내용은 추가하지 않아 top_news·tonight 은 기존 유지(대체 근거 없음)."
+ },
+ "tickers": {
+  "NVDA": {
+   "headline": "AI 투매 속 52주 저점 턱밑",
+   "move_reasons": [
+    "S&P -2.9%·SOX -4.7% 동반 급락, 반도체 투매",
+    "10-Q 지연·CEO 조사 등 지배구조 불안 지속",
+    "12월 들어 약세 이어져 매물 부담 확대"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "부정",
+    "summary": "52주 저점(124.5달러) 바로 위라 변동성 확대 구간임. 공시·조사 뉴스와 지수 반등 여부가 방향 좌우 전망.",
+    "key_events": [
+     "다음 실적 2027/02/25",
+     "10-Q·의회 조사 후속 뉴스"
+    ],
+    "watch_points": [
+     "52주 저점 124.5달러 방어 여부",
+     "VIX 26선 안착 여부"
+    ]
+   },
+   "analyst_take": "11/12 BMO·골드만·씨티·RBC 등이 목표가를 하향했으나 매수 의견은 유지함. 컨센서스 평균 목표가는 약 235.6달러로 현 주가와 괴리 큼.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "내부통제 중대 결함 공시·10-Q 12/9로 연기",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+     },
+     {
+      "issue": "황 CEO 이사회 조사·대만 출하 수출규정 점검",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+     },
+     {
+      "issue": "의회 中 칩 우회 유출 조사·황 증언",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://www.ewn.co.za/2026/12/04/how-the-nvidia-scandal-exposes-chinese-access-to-us-chips"
+     }
+    ],
+    "verdict": "경쟁 구조 훼손 신호는 없으나 지배구조·공시 리스크는 진행 중이라 경계 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "저점 방어 확인 전 추가 매수 자제",
+    "if_up": "20일선(147.64달러) 회복 시 → 보유 유지하며 반등 지속 여부 확인",
+    "if_down": "52주 저점(124.5달러) 이탈 시 → 비중 일부 축소 등 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 124.5,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 147.64,
+      "basis": "20일선"
+     }
+    ],
+    "risk": "지배구조·공시 리스크가 실제 규제 조치로 번질 경우"
+   },
+   "sources": [
+    {
+     "title": "Why Nvidia Stock Just Dropped Again",
+     "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/"
+    },
+    {
+     "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in focus",
+     "url": "https://www.morningstar.com/news/dow-jones/202612072016/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus"
+    }
+   ]
+  },
+  "GOOGL": {
+   "headline": "시장 급락에 52주 저점 근접",
+   "move_reasons": [
+    "뚜렷한 개별 이슈 없음(지수·빅테크 동반 약세)",
+    "나스닥 -3.0%, VIX +26.5% 위험회피 확산",
+    "20일선 아래 마감, 기술적 매물 출회"
+   ],
+   "driver_type": "매크로",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "개별 악재보다 지수 흐름 연동 구간임. 52주 저점(262.73달러) 지지 여부가 관건 전망.",
+    "key_events": [
+     "다음 실적 2027/02/04"
+    ],
+    "watch_points": [
+     "52주 저점 262.73달러 지지",
+     "빅테크 전반 AI 투자 심리"
+    ]
+   },
+   "analyst_take": "market.json 기준 최근 주요 목표가 변경 없음. 컨센서스 평균 약 392.7달러, 60명 중 53명 매수로 의견은 우호적임.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "개별 악재 없어 지수 안정 확인",
+    "if_up": "20일선(283.93달러) 회복 시 → 보유 유지, 50일선(306.46달러)까지 반등 여부 확인",
+    "if_down": "52주 저점(262.73달러) 이탈 시 → 비중 일부 축소 여부 점검",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 262.73,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 283.93,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 306.46,
+      "basis": "50일선"
+     }
+    ],
+    "risk": "시장 전반 AI 투자 회의론이 빅테크로 확산될 경우"
+   },
+   "sources": [
+    {
+     "title": "Nasdaq 100 falls as Tesla sinks and Nvidia extends slide",
+     "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+    }
+   ]
+  },
+  "MU": {
+   "headline": "실적 앞두고 반도체 동반 급락",
+   "move_reasons": [
+    "SOX -4.7%, 메모리·AI 반도체 동반 약세",
+    "실적(12/17) 앞둔 포지션 정리 가능성",
+    "중국 수요 약화 우려 잔존"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "12/17 실적 발표가 주간 최대 이벤트임. 실적 전까지 지수·반도체 변동성에 연동될 전망.",
+    "key_events": [
+     "12/17(목) 마이크론 실적 발표(미국 장마감 후, 한국 12/18 새벽)"
+    ],
+    "watch_points": [
+     "HBM 가이던스·메모리 가격",
+     "중국 수요 코멘트"
+    ]
+   },
+   "analyst_take": "market.json 기준 최근 주요 변경 없음. 컨센서스 평균 약 1,450.6달러, 49명 중 44명 매수로 우호적임.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "HBM·첨단 DRAM 공정 기술력과 3사 과점 구조",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "중국 클라우드 주문 축소 우려(수출통제)",
+      "type": "고객이탈",
+      "severity": "중간",
+      "new": false,
+      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+     }
+    ],
+    "verdict": "신규 위협은 없으나 기존 중국 수요 약화 우려가 이어져 경계 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "실적 전 변동성 감안해 비중 점검",
+    "if_up": "200일선(790.97달러) 회복 시 → 실적 전 비중 유지, 추격 추가는 자제",
+    "if_down": "20일선(700.3달러) 이탈 시 → 실적 전 비중 일부 축소로 변동성 관리 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 700.3,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 790.97,
+      "basis": "200일선"
+     }
+    ],
+    "risk": "실적·가이던스가 높아진 기대치에 못 미칠 경우"
+   },
+   "sources": [
+    {
+     "title": "Should You Buy Micron Stock Before Dec. 17?",
+     "url": "https://fool.com/investing/2026/12/07/should-you-buy-micron-stock-before-dec-17th"
+    }
+   ]
+  },
+  "BE": {
+   "headline": "AI 전력주 투매, 주간 -20%",
+   "move_reasons": [
+    "뚜렷한 개별 신규 이슈 없음(AI 인프라 투매 연동)",
+    "AI 데이터센터 투자 전망 하향 우려 지속",
+    "나스닥 -3.0%, 고변동 성장주 낙폭 확대"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "부정",
+    "summary": "주간 -20.6%로 낙폭이 큼. 수요 전망·SpaceX 건 관련 뉴스와 지수 반등 여부에 민감할 전망.",
+    "key_events": [
+     "다음 실적 2027/02/05"
+    ],
+    "watch_points": [
+     "20일선(185.63달러) 회복 여부",
+     "AI 데이터센터 투자 관련 뉴스"
+    ]
+   },
+   "analyst_take": "market.json 기준 최근 주요 변경 없음. 컨센서스 평균 약 278.7달러, 29명 중 17명 매수·10명 중립으로 의견 분산됨.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "고체산화물 연료전지(SOFC) 기술과 데이터센터 현지발전 납품 실적",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "SpaceX 4.3GW 건, 허가신청 단계로 확정 아님",
+      "type": "기타",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://journalarta.com/en/2026/12/07/bloom-energy-stock-slides-spacex-doubts-valuation-call/"
+     },
+     {
+      "issue": "BI, AI 데이터센터 투자 전망 40% 하향",
+      "type": "기타",
+      "severity": "중간",
+      "new": false,
+      "url": "https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion"
+     }
+    ],
+    "verdict": "신규 위협은 없으나 기존 수요 전망 하향·수주 불확실성가 이어져 경계 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "변동성 확대, 반등 확인 후 판단",
+    "if_up": "20일선(185.63달러) 회복 시 → 보유 유지, 50일선(212.87달러)까지 반등 확인",
+    "if_down": "추가 하락 시(하방 기준 없음, 지수 약세 지속 여부 확인) → 비중 축소 등 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "저항",
+      "price": 185.63,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 212.87,
+      "basis": "50일선"
+     }
+    ],
+    "risk": "AI 데이터센터 투자 둔화가 수주 전망에 반영될 경우"
+   },
+   "sources": [
+    {
+     "title": "Bloom Energy stock slides on SpaceX doubts",
+     "url": "https://journalarta.com/en/2026/12/07/bloom-energy-stock-slides-spacex-doubts-valuation-call/"
+    }
+   ]
+  },
+  "PANW": {
+   "headline": "고점권 차익실현, 시장 급락 연동",
+   "move_reasons": [
+    "뚜렷한 개별 이슈 없음(지수 급락 연동)",
+    "1개월 +34.6% 급등 후 차익실현 매물",
+    "52주 고점(481달러) 부근에서 되밀림"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "급등 후 조정 구간으로 20일선까지 되돌림 가능성 열려 있음. 별도 실적 일정 없어 지수 흐름 연동 전망.",
+    "key_events": [
+     "다음 실적 2027/02/17"
+    ],
+    "watch_points": [
+     "20일선 385.02달러 지지",
+     "보안주 상대강도"
+    ]
+   },
+   "analyst_take": "11/12 제프리스가 목표가를 450→400달러로 하향하되 Buy 유지함. 컨센서스 평균 418.9달러로 현 주가보다 낮아 밸류 부담 시사.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "고점권 조정, 눌림 확인 후 접근",
+    "if_up": "52주 고점(481.24달러) 돌파 시 → 추격보다 눌림 확인 후 진입 검토",
+    "if_down": "20일선(385.02달러) 부근 지지 확인 시 → 분할 진입 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 385.02,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 481.24,
+      "basis": "52주 고점"
+     }
+    ],
+    "risk": "급등 후 컨센서스 목표가 하회로 밸류 조정이 길어질 경우"
+   },
+   "sources": [
+    {
+     "title": "Nasdaq 100 falls as Tesla sinks and Nvidia extends slide",
+     "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+    }
+   ]
+  }
+ },
+ "strategy_summary": {
+  "overview": "지수·반도체 동반 급락으로 변동성이 커진 구간이라 보유 종목은 지지선 방어 여부 확인이 우선임. 추가 매수보다 리스크 점검 중심 대응을 검토.",
+  "focus": [
+   "NVDA 52주 저점(124.5달러) 방어 여부",
+   "12/17 MU 실적 전후 변동성",
+   "VIX 26선·S&P500 7,000선 지지"
+  ]
+ },
+ "news": {
+  "market_wrap": "12/10 미국장은 AI·반도체 투매로 S&P500 -2.9%, 나스닥 -3.0%, SOX -4.7% 급락함. VIX는 26.2로 26.5% 급등하며 위험회피 심리 확산.",
+  "mood": "위험회피",
+  "top_news": [
+   {
+    "rank": 1,
+    "title": "AI주 투매 지속, 나스닥 급락",
+    "summary": "엔비디아·테슬라 등 AI 관련주 약세가 이어지며 지수 하락 주도함. 12월 들어 낙폭 누적.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "AI 대형주 비중이 커 지수 전반 하방 압력으로 작용",
+    "source": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+   },
+   {
+    "rank": 2,
+    "title": "엔비디아 공시·CEO 거취 불안",
+    "summary": "10-Q 지연과 내부통제 결함, 경영진 관련 우려가 이어지고 있음.",
+    "impact": "하락",
+    "affects": "NASDAQ",
+    "why": "지수 내 최대 비중 종목의 신뢰도 훼손이 투심 위축",
+    "source": "Morningstar",
+    "url": "https://www.morningstar.com/news/dow-jones/202612072016/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus"
+   },
+   {
+    "rank": 3,
+    "title": "연준 금리·인플레 지표 경계",
+    "summary": "연준 금리 전망과 물가 지표가 반등 시도의 시험대로 거론됨. 10년물은 4.93%로 높은 수준.",
+    "impact": "혼조",
+    "affects": "둘다",
+    "why": "고금리 지속 시 성장주 밸류에이션 부담",
+    "source": "Khaleej Times(Reuters)",
+    "url": "https://www.khaleejtimes.com/business/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound"
+   },
+   {
+    "rank": 4,
+    "title": "마이크론 12/17 실적 앞두고 경계",
+    "summary": "메모리 사이클 정점 논란 속 실적 발표가 반도체 투심의 분수령.",
+    "impact": "혼조",
+    "affects": "NASDAQ",
+    "why": "AI 반도체 지표 역할로 SOX·나스닥 방향에 영향",
+    "source": "Motley Fool",
+    "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+   },
+   {
+    "rank": 5,
+    "title": "테슬라·스페이스X 관련 약세",
+    "summary": "테슬라가 10%대 급락하는 등 고밸류 성장주 매도가 확산됨.",
+    "impact": "하락",
+    "affects": "NASDAQ",
+    "why": "메가캡 성장주 낙폭이 지수 변동성 확대",
+    "source": "The Business Journal",
+    "url": "https://thebusinessjournal.com/wall-street-stocks-fall-nvidia-tesla-spacex"
+   }
+  ],
+  "tonight": [
+   "미국 주간 신규 실업수당·물가 관련 지표 확인 필요(시각 미확인)",
+   "VIX 26선 및 S&P500 7,000선 방어 여부",
+   "12/17 마이크론 실적 앞둔 반도체 흐름"
+  ]
+ }
+}
