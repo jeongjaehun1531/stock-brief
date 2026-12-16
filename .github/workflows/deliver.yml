@@ -31,7 +31,7 @@ concurrency:
 jobs:
   deliver:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 90   # 07:50 시작 → 08:50 전송까지 대기(약 60분) + 렌더·전송 여유
     env:
       TZ: Asia/Seoul
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
