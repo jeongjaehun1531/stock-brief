@@ -1,0 +1,556 @@
+{
+  "meta": {
+    "model": "sonnet",
+    "mode": "daily",
+    "session_date": "2026-12-16",
+    "notes": "선물 등락률(NQ +3.2%, ES +2.1%)은 12월물→3월물 교체로 부풀려진 것으로 판단(현물 대비 ES 괴리 0.08%→0.96%, 전일 파일의 3월물 추정 가격 대비 +1.1%). 원/달러 +2.4%는 야후 집계 시차 영향 포함, 16일 서울 종가는 1,350원(+5.6원). NVDA 中 출하 중단은 로이터 소식통 보도로 회사 미확인. 앤트로픽 170억달러 조달은 협의 단계. BE·PANW·GOOGL 개별 상승 이유, ECB·BoE 시각은 확인 못 함. MU 실적은 IR 공지 기준 12/17 장 마감 후, 콜 한국 12/18 06:30. 첫 수집에서 NVDA 시세가 누락돼 재수집함."
+  },
+  "tickers": {
+    "NVDA": {
+      "headline": "+3.4%, 반도체 반등에 동승",
+      "move_reasons": [
+        "SOX +6% 반도체 급반등에 동승(전일 -3.6% 되돌림)",
+        "中 발표: 트럼프, 대중 칩 수출 확대 의향(품목 미확인)",
+        "앤트로픽, 엔비디아 칩 구매용 170억달러 조달 협의 보도"
+      ],
+      "driver_type": "혼합",
+      "weekly_outlook": {
+        "stance": "중립",
+        "summary": "MU 실적(12/17 장 마감 후)과 12/18 트리플 위칭이 단기 방향을 좌우할 전망. 로이터의 中 출하 중단 보도에 회사는 즉답하지 않았고 이유·기간이 미공개라 변수로 남음.",
+        "key_events": [
+          "12/17(목) MU 실적(AI 반도체 심리)",
+          "12/18(금) 트리플 위칭",
+          "2/25 엔비디아 실적(market.json)"
+        ],
+        "watch_points": [
+          "中 출하 중단 보도에 대한 회사·정부 공식 입장",
+          "Trump-Xi 칩 수출 완화가 구체 허가로 이어지는지"
+        ]
+      },
+      "analyst_take": "컨센서스 목표가 평균 232달러·중간값 230달러로 현재가와 괴리가 크고 매수 51/보유 12/매도 2임. market.json 에 반영된 개별 변경은 없고 이번에 새로 확인한 증권사 변경도 없음.",
+      "extra_actions": [],
+      "moat_watch": {
+        "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+        "status": "이상 없음",
+        "threats": [
+          {
+            "issue": "L20 등 4종 中 출하 중단 보도(회사 즉답 없음)",
+            "type": "규제",
+            "severity": "높음",
+            "new": false,
+            "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869526"
+          },
+          {
+            "issue": "황 CEO 이사회 조사·대만 출하 수출규정 점검",
+            "type": "규제",
+            "severity": "높음",
+            "new": false,
+            "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+          },
+          {
+            "issue": "의회 中 칩 우회 유출 조사·황 증언",
+            "type": "규제",
+            "severity": "중간",
+            "new": false,
+            "url": "https://www.ewn.co.za/2026/12/04/how-the-nvidia-scandal-exposes-chinese-access-to-us-chips"
+          }
+        ],
+        "verdict": "CUDA 우위 훼손 신호는 없으나 中 출하 중단 보도는 회사 확인 전이고, 中 발표(트럼프 수출 확대 의향)는 구체 내용이 없어 불확실성이 이어짐"
+      },
+      "action_plan": {
+        "stance": "보유 유지",
+        "summary": "반등에도 52주 저점 근접, 비중 유지",
+        "if_up": "20일선(140.29달러) 회복 시 → 비중 유지하되 추격 추가는 자제하고 中 규제 결정 확인",
+        "if_down": "52주 저점(118.25달러) 이탈 시 → 일부 비중 축소로 리스크 관리 검토",
+        "levels": [
+          {
+            "label": "지지",
+            "price": 118.25,
+            "basis": "52주 저점"
+          },
+          {
+            "label": "저항",
+            "price": 140.29,
+            "basis": "20일선"
+          },
+          {
+            "label": "목표",
+            "price": 230.0,
+            "basis": "증권사 중간 목표가"
+          }
+        ],
+        "risk": "中 출하 중단이 회사 공식 확인되거나 수출 규제가 강화되면 반등이 쉽게 꺾일 수 있음"
+      },
+      "sources": [
+        {
+          "title": "Stocks close higher: chip stocks jump 6% (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+        },
+        {
+          "title": "Nasdaq closes 1.4% higher as chipmakers rally (Invezz)",
+          "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+        },
+        {
+          "title": "Nvidia halts some China AI shipments (Reuters via Taipei Times, 12/16)",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869526"
+        },
+        {
+          "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips (Reuters)",
+          "url": "https://www.marketscreener.com/news/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-source-says-ce7850dcda8df126"
+        }
+      ]
+    },
+    "GOOGL": {
+      "headline": "+1.3%, 52주 저점 근처 반등",
+      "move_reasons": [
+        "뚜렷한 개별 이슈 확인 못 함(지수·빅테크 반등 연동)",
+        "종가 266달러로 52주 저점(259달러) 바로 위",
+        "12/11 파이퍼 샌들러 '검색 광고 구조적 위협' 평가 여파는 진행 중"
+      ],
+      "driver_type": "매크로",
+      "weekly_outlook": {
+        "stance": "중립",
+        "summary": "주간 예정된 개별 이벤트는 없고 지수·금리와 AI 반도체 심리에 연동될 전망. 검색 광고의 AI 대체 논쟁이 상단을 누르는 변수임.",
+        "key_events": [
+          "12/18(금) 트리플 위칭",
+          "2/4 알파벳 실적(market.json)"
+        ],
+        "watch_points": [
+          "10년물 금리 4.9% 부근 흐름",
+          "검색 광고 예산 이동 관련 추가 리포트"
+        ]
+      },
+      "analyst_take": "컨센서스 목표가 평균 392달러·중간값 387달러, 매수 54/보유 7/매도 0으로 우호적임. 12/11 파이퍼 샌들러는 목표가를 345→342달러로 소폭 낮추며 검색 광고가 AI로 이동할 구조적 위험을 지적함.",
+      "extra_actions": [
+        {
+          "date": "12/11",
+          "firm": "Piper Sandler",
+          "rating": "의견 미확인",
+          "target": 342,
+          "prior_target": 345,
+          "note": "검색광고 AI 대체 위험"
+        }
+      ],
+      "moat_watch": {
+        "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+        "status": "주의",
+        "threats": [
+          {
+            "issue": "파이퍼, 광고주 예산 검색→AI 이동 '구조적 위험'",
+            "type": "기술대체",
+            "severity": "낮음",
+            "new": true,
+            "url": "https://fool.com/investing/2026/12/11/why-alphabet-stock-dropped-on-friday"
+          }
+        ],
+        "verdict": "TPU 등 수직 통합 해자는 유지되나 검색 매출 성장 둔화 전망(애널리스트 의견)은 지켜봐야 함"
+      },
+      "action_plan": {
+        "stance": "보유 유지",
+        "summary": "52주 저점 방어 여부 확인하며 유지",
+        "if_up": "20일선(279.22달러) 회복 시 → 비중 유지, 추격 추가는 자제",
+        "if_down": "52주 저점(259달러) 이탈 시 → 일부 비중 축소로 리스크 관리 검토",
+        "levels": [
+          {
+            "label": "지지",
+            "price": 259.0,
+            "basis": "52주 저점"
+          },
+          {
+            "label": "저항",
+            "price": 279.22,
+            "basis": "20일선"
+          },
+          {
+            "label": "목표",
+            "price": 387.0,
+            "basis": "증권사 중간 목표가"
+          }
+        ],
+        "risk": "AI가 검색 광고를 잠식한다는 시각이 확산되면 반등이 제한될 수 있음"
+      },
+      "sources": [
+        {
+          "title": "Why Alphabet Stock Dropped on Friday (Motley Fool, 12/11)",
+          "url": "https://fool.com/investing/2026/12/11/why-alphabet-stock-dropped-on-friday"
+        },
+        {
+          "title": "Stocks close higher: chip stocks jump 6% (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+        }
+      ]
+    },
+    "MU": {
+      "headline": "+7.9%, 애플 계약·실적 기대",
+      "move_reasons": [
+        "애플, 美 메모리 생산 약 85억달러 규모 계약 발표",
+        "SOX +6% 반도체 급반등에 동승",
+        "12/17 장 마감 후 실적 앞둔 기대감"
+      ],
+      "driver_type": "혼합",
+      "weekly_outlook": {
+        "stance": "중립",
+        "summary": "12/17(목) 장 마감 후 실적, 콜은 한국 12/18(금) 06:30임. 회사 가이던스는 매출 600~630억달러, 조정 EPS 37.15~39.15달러이며 컨센서스는 매출 620.4억달러·EPS 38.28달러임.",
+        "key_events": [
+          "12/17(목) 장 마감 후 실적(콜 현지 14:30 MT, 한국 12/18 06:30)",
+          "12/18(금) 트리플 위칭"
+        ],
+        "watch_points": [
+          "다음 분기 매출·마진 가이던스(DRAM 가격 인상폭 둔화 여부)",
+          "중국 수요·CXMT 추격 언급, 애플 계약 생산 시점(2028년 예정)"
+        ]
+      },
+      "analyst_take": "컨센서스 목표가 평균 1,395달러·중간값 1,500달러로 여력이 크고 매수 43/보유 5임. 12/3 골드만삭스는 매수로 상향하되 목표가를 1,100달러로 낮췄음.",
+      "extra_actions": [
+        {
+          "date": "12/03",
+          "firm": "Goldman Sachs",
+          "rating": "매수(상향)",
+          "target": 1100,
+          "prior_target": 1250,
+          "note": "급락은 매력적 진입 구간"
+        }
+      ],
+      "moat_watch": {
+        "moat": "HBM·첨단 DRAM 공정 기술력과 3사 과점 구조",
+        "status": "이상 없음",
+        "threats": [
+          {
+            "issue": "중국 클라우드 주문 축소 우려(수출통제)",
+            "type": "고객이탈",
+            "severity": "중간",
+            "new": false,
+            "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+          },
+          {
+            "issue": "CXMT HBM3E 수율 40%, MS 예상 상회(속도는 열세)",
+            "type": "경쟁",
+            "severity": "낮음",
+            "new": false,
+            "url": "https://stocktwits.com/news-articles/markets/equity/samsung-skhynix-pricier-parts-china-micron-rival-tops-ai-memory-yield-estimates/cN5Wab5R9tM"
+          }
+        ],
+        "verdict": "이번 주 새로운 위협은 확인 못 함. 기존 CXMT·중국 수요 우려는 실적에서 확인 필요"
+      },
+      "action_plan": {
+        "stance": "보유 유지",
+        "summary": "실적 전후 변동성 대비, 비중 유지",
+        "if_up": "실적·가이던스 호조로 종가가 50일선(801.0달러)·200일선(798.08달러) 위에서 안착하면 → 비중 유지, 추격 추가는 자제하고 눌림 때 분할 검토",
+        "if_down": "실적 후 가이던스 부진으로 200일선(798.08달러) 아래로 밀리고 20일선(701.96달러)에 근접하면 → 일부 비중 축소 검토. 실적 직전엔 갭 변동에 대비해 비중 점검",
+        "levels": [
+          {
+            "label": "지지",
+            "price": 798.08,
+            "basis": "200일선"
+          },
+          {
+            "label": "지지",
+            "price": 701.96,
+            "basis": "20일선"
+          },
+          {
+            "label": "목표",
+            "price": 1500.0,
+            "basis": "증권사 중간 목표가"
+          }
+        ],
+        "risk": "기대(위스퍼 EPS 39.86달러)가 높아 실적이 좋아도 차익실현으로 하락할 수 있음"
+      },
+      "sources": [
+        {
+          "title": "Micron to Report Fiscal Q1 Results on Dec 17, 2026 (콜 14:30 MT)",
+          "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+        },
+        {
+          "title": "Micron's whisper sits above its own guidance (Finviz, 12/11)",
+          "url": "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom"
+        },
+        {
+          "title": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal",
+          "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+        },
+        {
+          "title": "Stocks close higher: chip stocks jump 6% (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+        }
+      ]
+    },
+    "BE": {
+      "headline": "+7.8%, AI 인프라 반등 동승",
+      "move_reasons": [
+        "뚜렷한 개별 뉴스는 확인 못 함",
+        "SOX +6% AI 관련주 반등에 연동 추정(기사 확인 못 함)",
+        "20일선(184.54달러) 위로 복귀"
+      ],
+      "driver_type": "섹터",
+      "weekly_outlook": {
+        "stance": "중립",
+        "summary": "주간 예정된 개별 이벤트는 없고(다음 실적 2/5) AI 인프라 투자 심리와 금리에 연동될 전망. SpaceX 건 진행 상황이 변수임.",
+        "key_events": [
+          "12/18(금) 트리플 위칭",
+          "2/5 블룸에너지 실적(market.json)"
+        ],
+        "watch_points": [
+          "MU 실적 후 AI 투자 심리",
+          "SpaceX 4.3GW 건 허가·계약 구체화 여부"
+        ]
+      },
+      "analyst_take": "컨센서스 목표가 평균 279달러·중간값 290.5달러로 괴리가 크나 매수 17/보유 11/매도 1로 의견이 갈림. 12/7 모닝스타는 공정가치 102달러로 보수적 시각을 유지함.",
+      "extra_actions": [],
+      "moat_watch": {
+        "moat": "고체산화물 연료전지(SOFC) 기술과 데이터센터 현지발전 납품 실적",
+        "status": "이상 없음",
+        "threats": [
+          {
+            "issue": "SpaceX 4.3GW 건, 허가신청 단계로 확정 아님",
+            "type": "고객이탈",
+            "severity": "중간",
+            "new": false,
+            "url": "https://journalarta.com/en/2026/12/07/bloom-energy-stock-slides-spacex-doubts-valuation-call/"
+          },
+          {
+            "issue": "BI, AI 데이터센터 투자 전망 40% 하향",
+            "type": "기타",
+            "severity": "중간",
+            "new": false,
+            "url": "https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion"
+          }
+        ],
+        "verdict": "이번 주 새 위협은 확인 못 함. 기존 수요 전망 하향·수주 불확실성은 지속"
+      },
+      "action_plan": {
+        "stance": "보유 유지",
+        "summary": "변동성 큼, 추세 확인하며 유지",
+        "if_up": "50일선(204.35달러) 회복 시 → 비중 유지, 추격 추가는 자제",
+        "if_down": "20일선(184.54달러) 이탈 시 → 일부 비중 축소로 변동성 관리 검토",
+        "levels": [
+          {
+            "label": "지지",
+            "price": 184.54,
+            "basis": "20일선"
+          },
+          {
+            "label": "저항",
+            "price": 204.35,
+            "basis": "50일선"
+          },
+          {
+            "label": "저항",
+            "price": 226.76,
+            "basis": "200일선"
+          }
+        ],
+        "risk": "AI 인프라 투자 둔화나 SpaceX 건 무산 시 밸류에이션 부담이 급락으로 이어질 수 있음"
+      },
+      "sources": [
+        {
+          "title": "Bloom Energy Stock Is Up Over 83% (24/7 Wall St, 12/11)",
+          "url": "https://247wallst.com/investing/2026/12/11/bloom-energy-stock-is-up-over-83-heres-the-next-price-target/"
+        },
+        {
+          "title": "Stocks close higher: chip stocks jump 6% (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+        }
+      ]
+    },
+    "PANW": {
+      "headline": "+3.6%, 기술주 반등에 동승",
+      "move_reasons": [
+        "뚜렷한 개별 뉴스는 확인 못 함",
+        "나스닥 +1.5% 기술주 반등에 연동",
+        "한 달 +44% 급등 뒤 52주 고점(481달러) 5% 아래"
+      ],
+      "driver_type": "매크로",
+      "weekly_outlook": {
+        "stance": "중립",
+        "summary": "주간 예정된 개별 이벤트는 없고(다음 실적 2/17) 금리와 소프트웨어주 심리에 연동될 전망. 단기 급등으로 변동성 확대 가능성이 큼.",
+        "key_events": [
+          "12/18(금) 트리플 위칭",
+          "2/17 PANW 실적(market.json)"
+        ],
+        "watch_points": [
+          "10년물 4.9% 부근 금리와 소프트웨어 멀티플",
+          "12/10 보도된 내부자 매도(Form 144)·공매도 관심"
+        ]
+      },
+      "analyst_take": "컨센서스 목표가 평균 426달러가 현재가(455.27달러)보다 낮아 상승 여력이 제한적이며 매수 44/보유 9/매도 2임. 이번에 새로 확인한 증권사 변경은 없음.",
+      "extra_actions": [],
+      "moat_watch": {
+        "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+        "status": "이상 없음",
+        "threats": [],
+        "verdict": "새로운 위협 이슈 없음(경쟁사 CrowdStrike의 Zscaler 인수 관련 자료는 본문 미확인)"
+      },
+      "action_plan": {
+        "stance": "관망",
+        "summary": "급등 후 목표가 상회, 눌림 확인",
+        "if_up": "52주 고점(481.24달러) 돌파 후 안착 시 → 추격보다 눌림 때 분할 진입 검토",
+        "if_down": "20일선(409.75달러) 근접 시 → 지지 확인 후 분할 진입 검토",
+        "levels": [
+          {
+            "label": "지지",
+            "price": 409.75,
+            "basis": "20일선"
+          },
+          {
+            "label": "저항",
+            "price": 481.24,
+            "basis": "52주 고점"
+          }
+        ],
+        "risk": "한 달 +44% 급등 부담과 소프트웨어 멀티플 압축이 겹치면 조정 폭이 커질 수 있음"
+      },
+      "sources": [
+        {
+          "title": "Market Movers: PANW (TradingKey, 12/10)",
+          "url": "https://www.tradingkey.com/news/market-movers/262344582-market-movers-panw-20261210"
+        },
+        {
+          "title": "Stocks close higher: chip stocks jump 6% (The Company Chronicle)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+        }
+      ]
+    },
+    "ANT": {
+      "headline": "+1.7%, 4일째 상승·고점 근접",
+      "move_reasons": [
+        "칩 구매용 170억달러 조달 협의 보도(주가 영향은 불분명)",
+        "지수·반도체 반등에 연동",
+        "12/14 주요 증권사 매수 의견 개시 후 강세 지속"
+      ],
+      "driver_type": "혼합",
+      "weekly_outlook": {
+        "stance": "중립",
+        "summary": "종가 131.40달러로 52주 고점(134.57달러)에 근접했고 1/5(최대 303M주)·1/19(최대 353M주) 추가 락업 해제가 예정돼 있음. 이번 주는 지수·금리 흐름과 OpenAI 등 경쟁 모델 소식에 연동될 전망.",
+        "key_events": [
+          "12/18(금) 트리플 위칭",
+          "1/5 락업 해제(최대 303M주)",
+          "1/19 락업 해제(최대 353M주)"
+        ],
+        "watch_points": [
+          "신고가(134.57달러) 돌파 시도와 거래량",
+          "170억달러 칩 금융 확정 여부(새해 마무리 관측)"
+        ]
+      },
+      "analyst_take": "컨센서스 목표가 평균 147.84달러·중간값 150달러, 매수 37/보유 4/매도 1임. 12/14 모건스탠리(톱픽)·JP모건·씨티·TD카우언이 매수로 개시했고 바클레이즈는 기업 도입 둔화·데이터센터 지연·경쟁 심화를 우려함.",
+      "extra_actions": [],
+      "moat_watch": {
+        "moat": "Claude 모델 성능과 기업용 AI 고객 기반",
+        "status": "주의",
+        "threats": [
+          {
+            "issue": "오픈AI GPT-6.3 Astra, 코딩 벤치서 90% 저렴 주장",
+            "type": "경쟁",
+            "severity": "중간",
+            "new": true,
+            "url": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/"
+          }
+        ],
+        "verdict": "종합 지수는 Claude 65 대 GPT-6.3 Astra 64로 근접해 성능 격차는 좁고, 가격 경쟁이 새 변수임(벤치 수치는 오픈AI 주장 포함)"
+      },
+      "action_plan": {
+        "stance": "관망",
+        "summary": "신고가 근접·락업 물량 대기, 관망",
+        "if_up": "52주 고점(134.57달러) 돌파 후 안착 시 → 추격보다 눌림 때 분할 진입 검토",
+        "if_down": "1/5 락업 해제 전후 매물이 늘어 가격이 밀리면 → 진입 보류하고 거래량 안정 확인",
+        "levels": [
+          {
+            "label": "저항",
+            "price": 134.57,
+            "basis": "52주 고점"
+          },
+          {
+            "label": "목표",
+            "price": 147.84,
+            "basis": "증권사 평균 목표가"
+          }
+        ],
+        "risk": "추가 락업 물량과 경쟁 모델 가격 공세가 겹치면 상장 후 급등분이 빠르게 반납될 수 있음"
+      },
+      "sources": [
+        {
+          "title": "Anthropic falls 3.5% overnight as lockup release nears (StockAnalysis, 12/14)",
+          "url": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/"
+        },
+        {
+          "title": "Anthropic rises as bullish Wall St calls help offset lockup concerns (Reuters via Devdiscourse)",
+          "url": "https://www.devdiscourse.com/article/international/4020917-anthropic-rises-as-bullish-wall-st-calls-help-offset-lockup-expiry-concerns"
+        },
+        {
+          "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips (Reuters)",
+          "url": "https://www.marketscreener.com/news/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-source-says-ce7850dcda8df126"
+        }
+      ]
+    }
+  },
+  "strategy_summary": {
+    "overview": "반도체 주도 반등이지만 금리(10년물 4.90%)·달러 강세가 남아 있어 추격보다 보유 비중 점검이 우선임. MU 실적(12/17 장 마감 후) 전후 변동성에 대비해 조건부로 대응하는 기조임.",
+    "focus": [
+      "MU 실적: 12/17 장 마감 후, 콜 한국 12/18 06:30",
+      "NVDA 中 출하 중단 보도 후속과 대중 칩 수출 완화 여부",
+      "ANT 1/5 락업 해제 대비 및 신고가(134.57달러) 공방"
+    ]
+  },
+  "news": {
+    "market_wrap": "S&P500 +1.17%, 나스닥 +1.48%로 반등했고 애플-마이크론 계약과 대중 칩 수출 기대에 반도체(SOX)가 약 6% 급등함. 금리·달러·유가도 함께 올랐고, 카드의 선물 등락률은 3월물 교체 영향으로 실제보다 크게 표시된 것으로 보임.",
+    "mood": "위험선호",
+    "top_news": [
+      {
+        "rank": 1,
+        "title": "반도체 급반등, SOX +6%",
+        "summary": "애플이 마이크론과 美 메모리 생산 약 85억달러 규모 계약을 발표함(양산은 2028년 예정). 엔비디아 +3.4%, 마이크론 +7.9%로 마감함.",
+        "impact": "상승",
+        "affects": "NASDAQ",
+        "why": "반도체 비중이 큰 나스닥을 끌어올리는 주도 섹터임.",
+        "source": "The Company Chronicle",
+        "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+      },
+      {
+        "rank": 2,
+        "title": "마이크론 실적 12/17 장 마감 후",
+        "summary": "콜은 현지 14:30 MT(한국 12/18 06:30)임. 가이던스는 매출 600~630억달러·EPS 37.15~39.15달러, 컨센서스는 매출 620.4억달러·EPS 38.28달러임.",
+        "impact": "혼조",
+        "affects": "NASDAQ",
+        "why": "AI 반도체 심리를 가를 단일 이벤트로 나스닥 변동성을 키움.",
+        "source": "Finviz(Micron IR 전재)",
+        "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+      },
+      {
+        "rank": 3,
+        "title": "엔비디아 中 출하 중단 vs 수출 완화 기대",
+        "summary": "로이터는 엔비디아가 L20 등 규정 충족 칩 4종의 中 출하를 중단했다고 보도했고 회사는 즉답하지 않음. 반면 中 측은 트럼프가 칩 수출 확대 의향을 밝혔다고 발표함.",
+        "impact": "혼조",
+        "affects": "NASDAQ",
+        "why": "직전 분기 中·홍콩 매출이 110.5억달러라 결론에 따라 반도체주 실적 기대가 달라짐.",
+        "source": "로이터(Taipei Times)",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869526"
+      },
+      {
+        "rank": 4,
+        "title": "금리·달러 상승, 1월 인상 확률 82.7%",
+        "summary": "10년물 4.90%, 달러지수 약 +0.8%이며 1월 25bp 이상 인상 확률은 82.7%(일주일 전 74.1%)임. 원/달러는 16일 서울 종가 1,350원으로 이틀 새 약 28원 올랐고 외국인 주식 매도·수출업체 달러 매도 감소가 이유로 꼽힘.",
+        "impact": "하락",
+        "affects": "둘다",
+        "why": "금리 상승은 성장주 밸류에이션 부담이고 달러 강세는 대형주 해외 매출에 불리함.",
+        "source": "Invezz / The Company Chronicle",
+        "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+      },
+      {
+        "rank": 5,
+        "title": "유가 급등, 이라크 유조선 드론 피격",
+        "summary": "바스라항 인근 유조선이 드론 공격을 받아 WTI는 마감 후 78.8달러 부근(+3.6%), 브렌트 86.65달러(+4.2%)임. 금 선물은 약 -1.6%임.",
+        "impact": "하락",
+        "affects": "둘다",
+        "why": "유가 상승은 인플레·금리 부담을 키워 지수에 부담임.",
+        "source": "The Company Chronicle",
+        "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+      }
+    ],
+    "tonight": [
+      "22:30 미국 주간 신규 실업수당 청구(예상 19.5만건)·건축허가(예상 131만 가구)",
+      "ECB·영란은행 금리 결정(시각 미재확인)",
+      "12/18(금) 06:30 MU 실적 콜(실적은 17일 장 마감 후)",
+      "12/18(금) 트리플 위칭·BOJ 결정"
+    ]
+  }
+}
