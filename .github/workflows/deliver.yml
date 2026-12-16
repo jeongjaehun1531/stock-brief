@@ -12,10 +12,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "now = 기다리지 않고 바로 전송 / mock = 샘플 데이터로 수신 테스트"
+        description: "wait = 08:50 까지 기다렸다 전송(기본, 전송 기록 남김) / now = 바로 전송 / mock = 샘플 데이터로 수신 테스트"
         type: choice
-        options: [now, mock]
-        default: now
+        options: [wait, now, mock]
+        default: wait
       day:
         description: "data 폴더 날짜 (비우면 오늘 KST)"
         required: false
@@ -61,11 +61,11 @@ jobs:
           case "${{ github.event.inputs.mode }}" in
             now)  python main.py deliver --no-wait --force ${{ github.event.inputs.day && format('--day {0}', github.event.inputs.day) || '' }} 2>&1 | tee output/run.log ;;
             mock) python main.py mock --send 2>&1 | tee output/run.log ;;
-            *)    python main.py deliver 2>&1 | tee output/run.log ;;
+            *)    python main.py deliver ${{ github.event.inputs.day && format('--day {0}', github.event.inputs.day) || '' }} 2>&1 | tee output/run.log ;;
           esac
       - name: Record sent
-        # 정기 전송(push·예약·mode 없이 수동 실행)만 전송 기록 → 이후 지연된 예약 실행이 중복 전송하지 않음
-        if: success() && !github.event.inputs.mode
+        # 정기 전송(push·예약·수동 wait)만 전송 기록 → 이후 지연된 예약 실행이 중복 전송하지 않음
+        if: success() && github.event.inputs.mode != 'now' && github.event.inputs.mode != 'mock'
         run: |
           git add data/ || true
           git diff --cached --quiet && exit 0
