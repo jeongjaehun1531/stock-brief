@@ -1,0 +1,552 @@
+{
+ "meta": {
+  "model": "sonnet",
+  "mode": "daily",
+  "session_date": "2026-12-18",
+  "notes": "12/18 시황·MU·PANW·ANT·NVDA·BOJ를 확장 검색으로 보강함(Yahoo 12/18 시황, Benzinga, MarketBeat, MLQ, 24/7 Wall St 기사). 쿼드러플위칭 영향은 기사에서 확인 못 함. MU 실적 발표일은 12/17 장 마감 후로 봤으며 Benzinga 표기와 달라 미세 차이 가능. 니덤·로젠블랫 의견 등급 미확인, 날짜는 12/18로 추정. PANW BofA 커버리지 재개 날짜 미확인. 앤트로픽 패시브 매수액 추정치는 기사별로 다름. GOOGL·BE 당일 원인과 해자 위협 재검색은 못 함(12/18 위협 new:false 이월). 12/23 PCE·GDP 시각, 12/24 단축장 미확인."
+ },
+ "tickers": {
+  "NVDA": {
+   "headline": "전일 +11.8% 급등 뒤 추가 +2.5%",
+   "move_reasons": [
+    "12/17 SOX +8.7% 급등 이어 장중 반등 지속",
+    "12/17 러트닉 청문회 후 수출규칙 '수주 내' 발표 예고",
+    "12/17 52주 저점(118달러) 찍고 반등한 기술적 되돌림"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "52주 저점 부근에서 반등했으나 50일선·200일선 아래라 추세 전환 확인은 이름. 수출통제·수사 보도가 변동성 요인임.",
+    "key_events": [
+     "12/21(월) 미국장 재개",
+     "12/23(수) PCE·3분기 GDP(시각 미확인)",
+     "다음 실적 2/24"
+    ],
+    "watch_points": [
+     "수출 규칙 발표('수주 내') 내용",
+     "20일선(139달러) 지지 여부"
+    ]
+   },
+   "analyst_take": "평균 목표가 232달러(매수 51/보유 12/매도 2). 웰스파고가 반도체 10종 목표가를 낮췄다는 보도가 있으나 NVDA 수치는 미확인임.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "L20 등 4종 中 출하 중단 보도(회사 즉답 없음)",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869526"
+     },
+     {
+      "issue": "황 CEO 이사회 조사·대만 출하 수출규정 점검",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+     },
+     {
+      "issue": "뉴욕주 검찰, 이사회·메가스피드 관련 조사 보도",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://financefeeds.com/nvidia-nvda-stock-123-thursday-new-york-probe-lutnick-hearing-today-bull-133-bear-117/"
+     }
+    ],
+    "verdict": "CUDA 우위 훼손 신호는 없음. 수출통제·수사 리스크는 지속되나 위법 판단은 아님(신규 위협 재검색 못 함)"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "반등 확인 전까지 비중 유지",
+    "if_up": "50일선(174달러) 회복 시 → 추세 개선으로 보고 비중 유지, 추격 추가는 자제",
+    "if_down": "20일선(139달러) 이탈 후 52주 저점(118달러) 접근 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 139.39,
+      "basis": "20일선"
+     },
+     {
+      "label": "지지",
+      "price": 118.25,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 174.14,
+      "basis": "50일선"
+     }
+    ],
+    "risk": "수출통제·조사 이슈가 악화되거나 AI 투자 둔화 우려가 재부각될 경우"
+   },
+   "sources": [
+    {
+     "title": "24/7 Wall St - 엔비디아 하루 12% 상승",
+     "url": "https://247wallst.com/investing/2026/12/18/up-12-in-a-day-but-still-42-off-its-high-is-nvidia-stock-a-buy/"
+    },
+    {
+     "title": "Taipei Times - NVIDIA 중국 출하 중단 보도",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869526"
+    }
+   ]
+  },
+  "GOOGL": {
+   "headline": "완만한 상승, 주간 +5.1%",
+   "move_reasons": [
+    "뚜렷한 개별 이슈 없음(지수 강세 연동)",
+    "거래량 평균 대비 1.5배(만기일 영향 가능)",
+    "20일선 위에서 지지 확인"
+   ],
+   "driver_type": "매크로",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "20일선 위로 회복했으나 50일선(297달러) 아래임. 연말 거래 한산 속 지수 흐름 연동 전망.",
+    "key_events": [
+     "12/23(수) PCE·3분기 GDP",
+     "다음 실적 2/3"
+    ],
+    "watch_points": [
+     "50일선 회복 여부",
+     "AI 모델 출시 관련 소송 진행"
+    ]
+   },
+   "analyst_take": "평균 목표가 391달러(매수 54/보유 7/매도 0)로 우호적임. 최근 변경 내역은 수집분에 없음.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "파이퍼, 광고주 예산 검색→AI 이동 '구조적 위험'",
+      "type": "기술대체",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://fool.com/investing/2026/12/11/why-alphabet-stock-dropped-on-friday"
+     },
+     {
+      "issue": "4개 주, 안전 입증 전 AI 모델 출시 금지 가처분 신청",
+      "type": "규제",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://financefeeds.com/anthropic-ant-stock-131-thursday-second-record-close-nasdaq-100-entry-monday-bull-148-bear-116/"
+     }
+    ],
+    "verdict": "검색·TPU 해자는 유지됨. 4개 주 가처분은 법원 판단 전(신규 위협 재검색 못 함)"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "50일선 회복 여부 확인",
+    "if_up": "50일선(297달러) 상회 시 → 보유 유지, 분할 추가는 거래량 동반 여부 확인 후 검토",
+    "if_down": "20일선(280달러) 이탈 시 → 52주 저점(259달러) 근접 여부를 보며 비중 점검",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 279.58,
+      "basis": "20일선"
+     },
+     {
+      "label": "지지",
+      "price": 259.0,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 297.49,
+      "basis": "50일선"
+     }
+    ],
+    "risk": "AI 규제·광고 구조 변화 우려가 커질 경우"
+   },
+   "sources": [
+    {
+     "title": "Fool - Alphabet 주가 하락(12/11)",
+     "url": "https://fool.com/investing/2026/12/11/why-alphabet-stock-dropped-on-friday"
+    }
+   ]
+  },
+  "MU": {
+   "headline": "실적 후 가이던스 눈높이 못 미쳐 -6.2%",
+   "move_reasons": [
+    "가이던스 680억달러가 일부 기대에 못 미침(마진 정체)",
+    "NAND 약세·수출허가·규제 영향을 CEO가 언급",
+    "보유 매입 이후 29% 올라 호재 선반영"
+   ],
+   "driver_type": "개별이슈",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "실적은 매출 636억달러·EPS 39.93달러로 예상 상회했으나 마진 정체와 NAND 우려로 조정됨. 800달러 부근 200일선 방어가 관건임.",
+    "key_events": [
+     "12/23(수) PCE·3분기 GDP",
+     "다음 실적 3/24"
+    ],
+    "watch_points": [
+     "200일선(802달러) 방어",
+     "수출허가·중국 수요 코멘트"
+    ]
+   },
+   "analyst_take": "실적 후 목표가는 엇갈림(니덤 1,650→1,100 하향, 로젠블랫 1,900→2,000 상향). 평균 목표가 1,353달러(매수 42/보유 6).",
+   "extra_actions": [
+    {
+     "date": "12/18",
+     "firm": "Needham",
+     "rating": "의견 미확인",
+     "target": 1100,
+     "prior_target": 1650,
+     "note": "성장 둔화·NAND 우려"
+    },
+    {
+     "date": "12/18",
+     "firm": "Rosenblatt",
+     "rating": "의견 미확인",
+     "target": 2000,
+     "prior_target": 1900,
+     "note": "실적 호조 반영"
+    },
+    {
+     "date": "12/18",
+     "firm": "Freedom Broker",
+     "rating": "Buy 유지",
+     "target": 1250,
+     "prior_target": 1600,
+     "note": "목표가만 하향"
+    }
+   ],
+   "moat_watch": {
+    "moat": "HBM·첨단 DRAM 공정 기술력과 3사 과점 구조",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "중국 클라우드 주문 축소 우려(수출통제)",
+      "type": "고객이탈",
+      "severity": "중간",
+      "new": false,
+      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+     },
+     {
+      "issue": "CXMT HBM3E 수율 40%, MS 예상 상회(속도는 열세)",
+      "type": "경쟁",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://stocktwits.com/news-articles/markets/equity/samsung-skhynix-pricier-parts-china-micron-rival-tops-ai-memory-yield-estimates/cN5Wab5R9tM"
+     },
+     {
+      "issue": "CEO, 수출허가·DC 규제·소비시장 약세가 수요 전망에 영향 언급",
+      "type": "규제",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+     }
+    ],
+    "verdict": "과점·HBM 완판 구조는 유지됨. CXMT 추격·규제 영향은 지켜볼 사안(신규 위협 재검색 못 함)"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "800달러 부근 방어 확인",
+    "if_up": "실적 전 종가(860달러) 부근 회복 시 → 비중 유지, 추격 추가는 자제",
+    "if_down": "200일선(802달러) 종가 이탈 시 → 20일선(715달러)까지 조정 가능성에 대비해 비중 점검",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 802.42,
+      "basis": "200일선"
+     },
+     {
+      "label": "지지",
+      "price": 715.48,
+      "basis": "20일선"
+     },
+     {
+      "label": "목표",
+      "price": 1352.8,
+      "basis": "증권사 평균 목표가"
+     }
+    ],
+    "risk": "실적 호재 소진 후 메모리 사이클 정점 우려가 커질 경우"
+   },
+   "sources": [
+    {
+     "title": "Benzinga - MU 실적 후 하락·목표가",
+     "url": "https://www.benzinga.com/markets/earnings/26/12/64287359/micron-stock-falls-earnings-beat-19-billion-buyback-nand"
+    },
+    {
+     "title": "MarketBeat - MU 6.2% 하락",
+     "url": "https://www.marketbeat.com/instant-alerts/price-micron-technology-nasdaq-mu-stock-falls-62-after-analyst-downgrade-2026-12-18/"
+    },
+    {
+     "title": "StockAnalysis - MU 1Q FY27 실적",
+     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+    }
+   ]
+  },
+  "BE": {
+   "headline": "보합권, 주간 +21% 숨고르기",
+   "move_reasons": [
+    "뚜렷한 개별 이슈 없음",
+    "거래량 평균의 0.6배로 한산",
+    "최근 1주 급등 후 소폭 상승에 그침"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "200일선(227달러) 앞에서 숨고르기 중임. 수주 확정 소식이 방향성을 좌우함.",
+    "key_events": [
+     "다음 실적 2/4"
+    ],
+    "watch_points": [
+     "200일선(227달러) 돌파 여부",
+     "SpaceX 등 대형 수주 확정 여부"
+    ]
+   },
+   "analyst_take": "평균 목표가 279달러, 중간값 290달러(매수 17/보유 10/매도 2)로 의견이 갈림. 최근 변경 내역은 수집분에 없음.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "고체산화물 연료전지(SOFC) 기술과 데이터센터 현지발전 납품 실적",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "SpaceX 4.3GW 건, 허가신청 단계로 확정 아님",
+      "type": "고객이탈",
+      "severity": "중간",
+      "new": false,
+      "url": "https://journalarta.com/en/2026/12/07/bloom-energy-stock-slides-spacex-doubts-valuation-call/"
+     },
+     {
+      "issue": "BI, AI 데이터센터 투자 전망 40% 하향",
+      "type": "기타",
+      "severity": "중간",
+      "new": false,
+      "url": "https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion"
+     }
+    ],
+    "verdict": "이번 점검에서 새 위협은 확인 못 함. 수요 전망 하향·수주 불확실성은 지속"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "200일선 돌파 여부 관찰",
+    "if_up": "200일선(227달러) 상회 안착 시 → 비중 유지, 분할 추가 검토",
+    "if_down": "20일선(189달러) 이탈 시 → 급등분 반납 가능성에 대비해 비중 점검",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 188.84,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 227.26,
+      "basis": "200일선"
+     },
+     {
+      "label": "목표",
+      "price": 278.73,
+      "basis": "증권사 평균 목표가"
+     }
+    ],
+    "risk": "AI 데이터센터 투자 전망 하향이나 수주 불발이 확인될 경우"
+   },
+   "sources": [
+    {
+     "title": "Journal Arta - BE 주가와 SpaceX 의구심",
+     "url": "https://journalarta.com/en/2026/12/07/bloom-energy-stock-slides-spacex-doubts-valuation-call/"
+    }
+   ]
+  },
+  "PANW": {
+   "headline": "웰스파고 목표가 상향, +4.6%",
+   "move_reasons": [
+    "웰스파고 목표가 510→540달러 상향(Overweight 유지)",
+    "BofA가 매수·560달러로 커버리지 재개(날짜 미확인)",
+    "12월 들어 BTIG·미즈호도 목표가 상향 흐름"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "52주 고점(503달러) 바로 아래로 단기 과열 부담이 있음. 다음 실적(2/16)까지 모멘텀 vs 밸류에이션 싸움임.",
+    "key_events": [
+     "다음 실적 2/16"
+    ],
+    "watch_points": [
+     "503달러 고점 돌파 여부",
+     "20일선(422달러)과의 괴리"
+    ]
+   },
+   "analyst_take": "최근 상향이 이어져 웰스파고 540, BofA 560, BTIG 517, 미즈호 510달러. market.json 평균 목표가(431달러)보다 최신 목표가가 높음.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "고점 부근 추격 자제",
+    "if_up": "52주 고점(503달러) 돌파 후 안착 시 → 소량 분할 진입 검토",
+    "if_down": "20일선(422달러)까지 눌릴 경우 → 지지 확인 후 분할 진입 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 422.34,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 503.5,
+      "basis": "52주 고점"
+     }
+    ],
+    "risk": "주가가 52주 고점 부근이라 목표가 상향 후에도 밸류에이션 조정이 클 수 있음"
+   },
+   "sources": [
+    {
+     "title": "MarketBeat - PANW 웰스파고 목표가 상향",
+     "url": "https://www.marketbeat.com/instant-alerts/price-palo-alto-networks-nasdaq-panw-shares-up-46-following-analyst-upgrade-2026-12-18/"
+    }
+   ]
+  },
+  "ANT": {
+   "headline": "종가 사상 최고·시총 2조달러 돌파",
+   "move_reasons": [
+    "종가 155.07달러로 사상 최고, 시총 2조달러 첫 돌파",
+    "12/21 나스닥100 편입 앞둔 지수펀드 매수 기대",
+    "모멘텀 장세 속 거래량 평균의 2.5배"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "편입일(12/21) 전후 수급 변동성이 큼. 편입 후 '재료 소진' 매물이 나올 수 있음.",
+    "key_events": [
+     "12/21(월) 나스닥100 편입(예정)"
+    ],
+    "watch_points": [
+     "편입일 전후 수급·락업 물량 부담",
+     "52주 고점(156달러) 돌파 여부"
+    ]
+   },
+   "analyst_take": "평균 목표가 148달러로 현재가(155달러)보다 낮음(매수 39/보유 4/매도 1). 최근 변경 내역은 수집분에 없음.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "Claude 모델 성능과 기업용 AI 고객 기반",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "오픈AI GPT-6.3 Astra, 코딩 벤치서 90% 저렴 주장",
+      "type": "경쟁",
+      "severity": "중간",
+      "new": false,
+      "url": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/"
+     },
+     {
+      "issue": "4개 주, 안전 입증 전 AI 모델 출시 금지 가처분 신청",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://financefeeds.com/anthropic-ant-stock-131-thursday-second-record-close-nasdaq-100-entry-monday-bull-148-bear-116/"
+     }
+    ],
+    "verdict": "모델 경쟁력 훼손 신호는 없음. 가처분은 법원 판단 전(신규 위협 재검색 못 함)"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "편입 후 수급 소화 확인",
+    "if_up": "52주 고점(156달러) 돌파 후 안착 시 → 소량 분할 진입 검토",
+    "if_down": "편입 후 급락하며 20일선(114달러) 접근 시 → 지지 확인 후 진입 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 113.72,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 155.99,
+      "basis": "52주 고점"
+     }
+    ],
+    "risk": "편입 수급 종료 후 평균 목표가 밑으로 되돌림이 나올 수 있음"
+   },
+   "sources": [
+    {
+     "title": "Yahoo Finance - 12/18 장 마감 시황",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    },
+    {
+     "title": "Finviz - ANT 나스닥100 편입 12/21",
+     "url": "https://finviz.com/news/430113/anthropic-shares-rise-as-nasdaq-100-inclusion-is-scheduled-for-december-21-under-fast-entry-rule"
+    }
+   ]
+  }
+ },
+ "strategy_summary": {
+  "overview": "지수 급반등 뒤 연말 거래 한산 구간이라 추격보다 지지선 방어 확인이 우선임. 12/21 ANT 편입 수급과 12/23 PCE·GDP를 앞두고 변동성에 대비함.",
+  "focus": [
+   "12/21 ANT 나스닥100 편입 수급",
+   "MU 200일선(802달러) 방어",
+   "12/23 PCE·GDP와 10년물 5% 근접"
+  ]
+ },
+ "news": {
+  "market_wrap": "S&P500 +1.46%·NASDAQ +1.92%로 3거래일 연속 상승했고 VIX는 17.4로 14.7% 하락함. 전날 SOX가 약 9% 급등한 모멘텀이 이어졌으나 MU 하락으로 SOX는 +0.14%에 그침.",
+  "mood": "위험선호",
+  "top_news": [
+   {
+    "rank": 1,
+    "title": "ANT 12/21 나스닥100 편입",
+    "summary": "앤트로픽이 12/21 나스닥100에 편입 예정이며 종가 기준 시총 2조달러를 처음 넘음. 패시브 매수 추정치는 매체별 편차가 크고(60억~187억달러) 편입 후 수급 소멸 가능성도 있음.",
+    "impact": "혼조",
+    "affects": "NASDAQ",
+    "why": "초대형주 편입에 따른 지수 내 비중 재조정과 다른 종목 매도 수급이 발생함.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   },
+   {
+    "rank": 2,
+    "title": "PCE·3분기 GDP 12/23 발표",
+    "summary": "달력 요약상 12/23(수) 미국 PCE와 3분기 GDP가 예정됨. 구체 시각은 확인 못 함.",
+    "impact": "혼조",
+    "affects": "둘다",
+    "why": "물가·성장 결과가 연준 금리 경로 기대를 바꿔 지수에 영향을 줌.",
+    "source": "Thrive in Markets",
+    "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+   },
+   {
+    "rank": 3,
+    "title": "BOJ 1.5% 인상, 10년물 4.98%",
+    "summary": "일본은행이 7-2 표결로 25bp 올려 1.5%로 결정하고 추가 인상 의지를 밝힘(12/21 시행). 미 10년물은 5%에 근접하고 달러/엔은 161엔대임.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "금리 상승과 엔 캐리 청산 우려는 성장주 밸류에이션에 부담이 됨.",
+    "source": "MLQ.ai",
+    "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
+   },
+   {
+    "rank": 4,
+    "title": "MU 가이던스 눈높이 못 미쳐 -6.2%",
+    "summary": "매출 636억달러·EPS 39.93달러로 예상을 웃돌았으나 마진 정체와 NAND 약세로 하락함. 니덤은 목표가를 낮추고 로젠블랫은 올림.",
+    "impact": "하락",
+    "affects": "NASDAQ",
+    "why": "AI 메모리 대표주 조정은 반도체 반등 지속성에 대한 시험대임.",
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/64287359/micron-stock-falls-earnings-beat-19-billion-buyback-nand"
+   },
+   {
+    "rank": 5,
+    "title": "엔비디아 수출규칙 '수주 내' 예고",
+    "summary": "러트닉 상무장관이 상원에서 칩 수출 규칙이 곧 나온다고 밝힘. 내용은 미공개라 불확실성이 남음.",
+    "impact": "혼조",
+    "affects": "둘다",
+    "why": "시총 최상위 종목의 수출 규제 내용이 지수 변동성을 좌우함.",
+    "source": "24/7 Wall St",
+    "url": "https://247wallst.com/investing/2026/12/18/up-12-in-a-day-but-still-42-off-its-high-is-nvidia-stock-a-buy/"
+   }
+  ],
+  "tonight": [
+   "주말 휴장 — 12/21(월) 미국장 재개",
+   "12/21(월) ANT 나스닥100 편입일(예정)",
+   "12/23(수) 미국 PCE·3분기 GDP(시각 미확인)",
+   "12/25(금) 크리스마스 미국장 휴장"
+  ]
+ }
+}
