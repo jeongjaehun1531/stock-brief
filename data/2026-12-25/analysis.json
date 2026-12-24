@@ -1,0 +1,688 @@
+{
+ "meta": {
+  "model": "sonnet",
+  "mode": "daily",
+  "session_date": "2026-12-24",
+  "notes": "12/24는 13:00 ET 조기 마감. 트럼프의 법안 서명 방침 보도는 마감 무렵~직후로 종가 반영은 제한적으로 추정(보도 시각 13:33 ET 기준 기사), 실제 서명 여부는 작성 시점 미확인. GOOGL·BE·PANW는 당일 개별 원인 기사 미확인(PANW 근거 기사는 12/18자). MU 중국 보복 표적 위험은 2차 매체 인용으로 신뢰도 낮음, 12/28 배당 일정은 기사 제목 기준. ANT 제프리스 의견 날짜는 기사별 상이(12/14 또는 12/23), 락업 1/5 외 일정 상이. 유가·호르무즈 기사는 12/21자이며 당일 유가는 미확인. 당일 지수 마감 기사 미확보로 시황은 market.json 수치 기준."
+ },
+ "tickers": {
+  "NVDA": {
+   "headline": "법안 결론 앞두고 소폭 상승",
+   "move_reasons": [
+    "반일장 +0.7%, 거래량 평소의 42%",
+    "S&P500·나스닥 상승에 동행(SOX는 -0.9%)",
+    "서명 방침 보도는 마감 무렵, 시간외 약세"
+   ],
+   "driver_type": "매크로",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "트럼프가 칩 수출통제 법안에 서명하겠다고 밝혀 재개장 때 변동이 예상됨. 실제 서명 시점과 중국의 대응 수위가 관건.",
+    "key_events": [
+     "12/28(월) 23:30 정규장 재개",
+     "12/31(목) 04:00 FOMC 의사록",
+     "1/10(일) 中 희토류 규제 유예 만료",
+     "2/24(수) 실적(다음)"
+    ],
+    "watch_points": [
+     "법안 서명 시점",
+     "중국 보복 조치",
+     "20일선(138달러) 유지"
+    ]
+   },
+   "analyst_take": "매수 51·보유 12·매도 2, 평균 목표가 233달러. 12월 들어 매수 의견은 유지하되 UBS·씨티·BofA 등이 목표가를 낮춤.",
+   "extra_actions": [
+    {
+     "date": "12/21",
+     "firm": "UBS",
+     "rating": "Buy",
+     "target": 170,
+     "note": "매수 유지"
+    },
+    {
+     "date": "12/21",
+     "firm": "Barclays",
+     "rating": "Buy",
+     "target": 210,
+     "note": "매수 유지"
+    },
+    {
+     "date": "12/17",
+     "firm": "Wells Fargo",
+     "rating": "Buy",
+     "target": 200,
+     "note": "목표가 하향",
+     "prior_target": 250
+    },
+    {
+     "date": "12/15",
+     "firm": "BofA",
+     "rating": "Buy",
+     "target": 180,
+     "note": "목표가 하향",
+     "prior_target": 280
+    }
+   ],
+   "moat_watch": {
+    "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "트럼프, AI칩 대중 수출통제 법안 서명 방침",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+     },
+     {
+      "issue": "L20 등 4종 中 출하 중단 보도(회사 즉답 없음)",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869526"
+     },
+     {
+      "issue": "황 CEO 이사회 조사·대만 출하 수출규정 점검",
+      "type": "규제",
+      "severity": "높음",
+      "new": false,
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+     }
+    ],
+    "verdict": "CUDA 해자는 유지. 새 경쟁 위협 없으나 中 시장 접근 제한은 현실화 단계"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "재개장 반응 확인 전 추가 매수 보류",
+    "if_up": "20일선(138달러) 위를 지키면 → 비중 유지, 50일선(167달러) 전까지 추격 자제",
+    "if_down": "20일선(138달러)을 이탈하거나 중국 보복이 발표되면 → 52주 저점(118달러) 염두에 두고 비중 점검 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 137.58,
+      "basis": "20일선"
+     },
+     {
+      "label": "지지",
+      "price": 118.25,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 167.21,
+      "basis": "50일선"
+     }
+    ],
+    "risk": "법안 발효·중국 보복이 매출 전망 하향으로 번질 경우"
+   },
+   "sources": [
+    {
+     "title": "Trump says he will sign chip export bill",
+     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+     "title": "Trump says he'll sign AI chips export bill",
+     "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+    },
+    {
+     "title": "China weighs rare earth curbs",
+     "url": "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
+    }
+   ]
+  },
+  "GOOGL": {
+   "headline": "50일선 회복하며 +1.2%",
+   "move_reasons": [
+    "Gemini Helium 비용 경쟁력 평가 지속",
+    "주간 +4.6%, 지수(+0.7%)보다 강세",
+    "얇은 반일장, 당일 새 재료는 확인 안 됨"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "50일선(293달러)에 막 올라선 구간임. 회사 일정이 없어 안착 여부는 금리와 AI 투자 심리에 달릴 전망.",
+    "key_events": [
+     "12/28(월) 23:30 정규장 재개",
+     "12/31(목) 04:00 FOMC 의사록",
+     "2/3(수) 실적(다음)"
+    ],
+    "watch_points": [
+     "50일선(293달러) 안착",
+     "20일선(283달러) 유지",
+     "10년물 5%대"
+    ]
+   },
+   "analyst_take": "매수 54·보유 7·매도 0, 평균 목표가 392달러. 웰스파고는 12/14 비중확대를 유지하며 목표가를 375달러로 올림.",
+   "extra_actions": [
+    {
+     "date": "12/14",
+     "firm": "Wells Fargo",
+     "rating": "Overweight",
+     "target": 375,
+     "note": "목표가 상향",
+     "prior_target": 365
+    }
+   ],
+   "moat_watch": {
+    "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "파이퍼, 광고주 예산 검색→AI 이동 '구조적 위험'",
+      "type": "기술대체",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://fool.com/investing/2026/12/11/why-alphabet-stock-dropped-on-friday"
+     },
+     {
+      "issue": "4개 주, 안전 입증 전 AI 모델 출시 금지 가처분 신청",
+      "type": "규제",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://financefeeds.com/anthropic-ant-stock-131-thursday-second-record-close-nasdaq-100-entry-monday-bull-148-bear-116/"
+     }
+    ],
+    "verdict": "새 위협 이슈 없음. Gemini 가격 경쟁력은 해자에 우호적"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "50일선 안착 확인하며 보유",
+    "if_up": "50일선(293달러) 위에 안착하면 → 비중 유지, 200일선(334달러)까지 흐름 확인",
+    "if_down": "20일선(283달러)을 이탈하면 → 52주 저점(259달러) 가능성에 대비해 비중 점검 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 282.72,
+      "basis": "20일선"
+     },
+     {
+      "label": "지지",
+      "price": 259.0,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 333.9,
+      "basis": "200일선"
+     }
+    ],
+    "risk": "설비투자 부담·잉여현금흐름 악화 우려가 커질 경우"
+   },
+   "sources": [
+    {
+     "title": "Alphabet jumps on Gemini Helium praise",
+     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html"
+    }
+   ]
+  },
+  "MU": {
+   "headline": "수출통제 우려에 -1.4%",
+   "move_reasons": [
+    "법안 서명 대기, 中 보복 표적 우려",
+    "SOX -0.9%로 반도체 전반 약세",
+    "실적 후 목표가 하향 여파 지속(주간 -11.6%)"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "50일선(776달러)·200일선(810달러) 아래라 반등 확인이 필요함. 법안 서명과 중국 대응, 업황 정점 논쟁이 변수.",
+    "key_events": [
+     "12/28(월) 배당 관련 일정(기사 기준)",
+     "12/31(목) 04:00 FOMC 의사록",
+     "1/10(일) 中 희토류 규제 유예 만료",
+     "3/24(수) 실적(다음)"
+    ],
+    "watch_points": [
+     "50일선(776달러) 회복",
+     "20일선(744달러) 지지",
+     "中 메모리 업체 겨냥 조치"
+    ]
+   },
+   "analyst_take": "매수 43·보유 5·매도 1, 평균 목표가 1,287달러. 매수 의견은 대체로 유지하나 니덤·레이먼드제임스 등이 목표가를 크게 낮춤.",
+   "extra_actions": [
+    {
+     "date": "12/21",
+     "firm": "Argus",
+     "rating": "Buy",
+     "target": 1200,
+     "note": "실적 변동성 우려",
+     "prior_target": 1500
+    },
+    {
+     "date": "12/18",
+     "firm": "Goldman Sachs",
+     "rating": "Buy",
+     "target": 1100,
+     "note": "매수 유지"
+    },
+    {
+     "date": "12/18",
+     "firm": "Needham",
+     "rating": "Buy",
+     "target": 1100,
+     "note": "목표가 하향",
+     "prior_target": 1650
+    },
+    {
+     "date": "12/18",
+     "firm": "Raymond James",
+     "rating": "Buy",
+     "target": 990,
+     "note": "목표가 하향",
+     "prior_target": 1500
+    }
+   ],
+   "moat_watch": {
+    "moat": "HBM·첨단 DRAM 공정 기술력과 3사 과점 구조",
+    "status": "주의",
+    "threats": [
+     {
+      "issue": "中 보복이 美 메모리 업체를 겨냥할 위험",
+      "type": "규제",
+      "severity": "낮음",
+      "new": true,
+      "url": "https://coinalertnews.com/news/2026/12/24/micron-slides-chip-export-bill"
+     },
+     {
+      "issue": "중국 클라우드 주문 축소 우려(수출통제)",
+      "type": "고객이탈",
+      "severity": "중간",
+      "new": false,
+      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+     },
+     {
+      "issue": "CXMT HBM3E 수율 40%, MS 예상 상회(속도는 열세)",
+      "type": "경쟁",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://stocktwits.com/news-articles/markets/equity/samsung-skhynix-pricier-parts-china-micron-rival-tops-ai-memory-yield-estimates/cN5Wab5R9tM"
+     }
+    ],
+    "verdict": "HBM 3사 과점은 유지. 중국의 보복 표적 가능성은 지켜볼 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "20일선 지지 확인하며 보유",
+    "if_up": "50일선(776달러)·200일선(810달러)을 차례로 회복하면 → 비중 유지, 추격 추가 자제",
+    "if_down": "20일선(744달러)을 이탈하면 → 비중 일부 축소 등 리스크 점검 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 744.08,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 776.24,
+      "basis": "50일선"
+     },
+     {
+      "label": "저항",
+      "price": 810.04,
+      "basis": "200일선"
+     }
+    ],
+    "risk": "중국 보복이 메모리로 향하거나 업황 정점 우려로 목표가 하향이 이어질 경우"
+   },
+   "sources": [
+    {
+     "title": "Micron slides as export bill weighs",
+     "url": "https://coinalertnews.com/news/2026/12/24/micron-slides-chip-export-bill"
+    },
+    {
+     "title": "China weighs rare earth curbs",
+     "url": "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
+    },
+    {
+     "title": "MU 애널리스트 전망",
+     "url": "https://stockanalysis.com/stocks/mu/forecast/"
+    }
+   ]
+  },
+  "BE": {
+   "headline": "전일 급등 뒤 -2.3% 되돌림",
+   "move_reasons": [
+    "12/23 +5.1% 급등 후 차익 실현 추정",
+    "뚜렷한 당일 개별 악재는 확인 안 됨",
+    "거래량 평소의 31%로 얇은 반일장"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "200일선(229달러) 아래에서 숨 고르기 중임. 오라클 Jupiter 프로젝트 지연은 매출 인식 시점의 부담 요인.",
+    "key_events": [
+     "12/28(월) 23:30 정규장 재개",
+     "12/31(목) 04:00 FOMC 의사록",
+     "2/4(목) 실적(다음)"
+    ],
+    "watch_points": [
+     "200일선(229달러) 돌파",
+     "20일선(200달러) 지지",
+     "Jupiter 지연 영향"
+    ]
+   },
+   "analyst_take": "매수 16·보유 10·매도 2, 평균 목표가 275달러(최저 102달러). 12/1 제프리스가 보유를 유지하며 목표가를 227달러로 낮춤.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "고체산화물 연료전지(SOFC) 기술과 데이터센터 현지발전 납품 실적",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "SpaceX 4.3GW 건, 허가신청 단계로 확정 아님",
+      "type": "고객이탈",
+      "severity": "중간",
+      "new": false,
+      "url": "https://journalarta.com/en/2026/12/07/bloom-energy-stock-slides-spacex-doubts-valuation-call/"
+     },
+     {
+      "issue": "BI, AI 데이터센터 투자 전망 40% 하향",
+      "type": "기타",
+      "severity": "중간",
+      "new": false,
+      "url": "https://theinference.org/article/bloom-energy-fell-9-as-bloomberg-intelligence-cuts-2027-2030-ai-data-center-spending-40-to-754-8-billion"
+     }
+    ],
+    "verdict": "새 경쟁 위협 없음. 프로젝트 지연·투자 전망 하향은 수요 시점 리스크"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "200일선 돌파 여부 확인",
+    "if_up": "200일선(229달러)을 돌파해 안착하면 → 비중 유지, 평균 목표가(275달러) 접근 시 일부 차익 점검 검토",
+    "if_down": "20일선(200달러)과 50일선(198달러)을 함께 이탈하면 → 비중 점검 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 200.23,
+      "basis": "20일선"
+     },
+     {
+      "label": "지지",
+      "price": 197.61,
+      "basis": "50일선"
+     },
+     {
+      "label": "저항",
+      "price": 228.5,
+      "basis": "200일선"
+     }
+    ],
+    "risk": "Jupiter 등 대형 프로젝트 지연이 매출 전망 하향으로 이어질 경우"
+   },
+   "sources": [
+    {
+     "title": "Bloom Energy price down 2.9%",
+     "url": "https://www.marketbeat.com/instant-alerts/price-bloom-energy-nyse-be-stock-price-down-29-heres-why-2026-12-24/"
+    },
+    {
+     "title": "Oracle Jupiter pipeline delay",
+     "url": "https://finance.yahoo.com/energy/articles/oracle-jupiter-pipeline-three-months-145034815.html"
+    }
+   ]
+  },
+  "PANW": {
+   "headline": "500달러 돌파, +0.9%",
+   "move_reasons": [
+    "보안주 강세 흐름 지속(주간 +7.5%)",
+    "Clutch Security 인수 등 AI 보안 기대",
+    "당일 새 개별 재료는 확인 안 됨"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "52주 고점(507달러)까지 약 1%임. 평균 목표가를 웃도는 급등 구간이라 연말 차익 실현에 유의.",
+    "key_events": [
+     "12/28(월) 23:30 정규장 재개",
+     "12/31(목) 04:00 FOMC 의사록",
+     "2/16(화) 실적(다음)"
+    ],
+    "watch_points": [
+     "507달러 돌파·안착",
+     "20일선(451달러)과의 괴리"
+    ]
+   },
+   "analyst_take": "12월 웨드부시·미즈호·웰스파고 등이 잇달아 목표가를 올림. 다만 컨센서스 평균 436달러는 현재가를 밑돔.",
+   "extra_actions": [
+    {
+     "date": "12/21",
+     "firm": "Citizens",
+     "rating": "Market Outperform",
+     "target": 525,
+     "note": "목표가 상향",
+     "prior_target": 415
+    },
+    {
+     "date": "12/18",
+     "firm": "Wells Fargo",
+     "rating": "Overweight",
+     "target": 540,
+     "note": "목표가 상향",
+     "prior_target": 510
+    },
+    {
+     "date": "12/16",
+     "firm": "JP Morgan",
+     "rating": "Overweight",
+     "target": 493,
+     "note": "목표가 상향",
+     "prior_target": 415
+    },
+    {
+     "date": "12/11",
+     "firm": "Jefferies",
+     "rating": "Buy",
+     "target": 550,
+     "note": "목표가 상향",
+     "prior_target": 450
+    }
+   ],
+   "moat_watch": {
+    "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "고점 부근 추격 자제",
+    "if_up": "52주 고점(507달러)을 돌파해 안착하면 → 소량 분할 진입 검토",
+    "if_down": "20일선(451달러)까지 눌리면 → 지지 확인 후 분할 진입 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 451.23,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 506.91,
+      "basis": "52주 고점"
+     }
+    ],
+    "risk": "모멘텀이 꺾이면 높은 밸류에이션 탓에 조정 폭이 클 수 있음"
+   },
+   "sources": [
+    {
+     "title": "PANW 최고가와 보안주 랠리(12/18)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64300511/palo-alto-networks-stock-hits-record-high-as-cybersecurity-rally-accelerates"
+    },
+    {
+     "title": "PANW 목표가 변경",
+     "url": "https://www.benzinga.com/quote/PANW/price-targets"
+    }
+   ]
+  },
+  "ANT": {
+   "headline": "종가 최고치 경신, +2.7%",
+   "move_reasons": [
+    "급락 뒤 반등세 지속(주간 +14%)",
+    "크레이머 호평·신모델 기대",
+    "장중 160달러대 터치 후 상승폭 축소"
+   ],
+   "driver_type": "개별이슈",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "52주 고점(162달러) 부근이고 평균 목표가를 웃돎. 1/5 락업 해제를 앞두고 변동이 커질 전망.",
+    "key_events": [
+     "12/28(월) 23:30 정규장 재개",
+     "12/31(목) 04:00 FOMC 의사록",
+     "1/5(화) 락업 해제 예정"
+    ],
+    "watch_points": [
+     "162달러 돌파",
+     "락업 해제 물량",
+     "AI 모델 가격 경쟁"
+    ]
+   },
+   "analyst_take": "제프리스($165)·씨티($185)가 매수 의견을 냄. 평균 목표가 149달러는 현재가를 밑돌아 눈높이 조정 여부가 관건.",
+   "extra_actions": [
+    {
+     "date": "12/23",
+     "firm": "Jefferies",
+     "rating": "Buy",
+     "target": 165,
+     "note": "최선호주, 신모델 평가"
+    },
+    {
+     "date": "12/23",
+     "firm": "Citi",
+     "rating": "Buy",
+     "target": 185,
+     "note": "AI 동종 대비 저평가"
+    },
+    {
+     "date": "12/10",
+     "firm": "Rosenblatt",
+     "rating": "의견 미확인",
+     "target": 145,
+     "note": "목표가 제시"
+    }
+   ],
+   "moat_watch": {
+    "moat": "Claude 모델 성능과 기업용 AI 고객 기반",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "구글 Gemini Helium, 동급 성능을 약 1/3 비용에",
+      "type": "경쟁",
+      "severity": "중간",
+      "new": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html"
+     },
+     {
+      "issue": "전용 데이터센터(웨스트버지니아) 일부 붕괴 보도",
+      "type": "공급망",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://www.financialmarkets.com/article/anthropic-has-lost-12-in-two-days-as-a-nasdaq-100-member-the-buying-came-before"
+     },
+     {
+      "issue": "오픈AI GPT-6.3 Astra, 코딩 벤치서 90% 저렴 주장",
+      "type": "경쟁",
+      "severity": "중간",
+      "new": false,
+      "url": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/"
+     }
+    ],
+    "verdict": "기업용 기반은 유지, 가격 경쟁은 지속. 새 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "신고가 추격보다 락업 확인",
+    "if_up": "52주 고점(162달러)을 넘어 안착해도 → 락업 물량 소화를 확인한 뒤 소량 분할 진입 검토",
+    "if_down": "20일선(126달러) 부근까지 밀리면 → 지지와 물량 소화 확인 후 진입 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 126.47,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 161.87,
+      "basis": "52주 고점"
+     }
+    ],
+    "risk": "상장 초기라 가격 기준이 얕고 락업 물량이 겹치면 급락 가능"
+   },
+   "sources": [
+    {
+     "title": "Anthropic up 80% in a month",
+     "url": "https://247wallst.com/investing/2026/12/24/jim-cramer-called-anthropic-one-of-the-top-stocks-you-consider-for-your-kids-today-its-climbing-3-and-is-up-80-in-a-month/"
+    },
+    {
+     "title": "Anthropic hits record $160",
+     "url": "https://en.cryptonomist.ch/2026/12/24/anthropic-stock-rally/"
+    }
+   ]
+  }
+ },
+ "strategy_summary": {
+  "overview": "지수는 반등했지만 법안 서명 방침이 마감 무렵 나와 반도체는 다음 거래일 확인이 필요함. 연휴 동안 추격보다 보유 유지와 지지선 점검이 적절한 국면.",
+  "focus": [
+   "법안 서명과 중국 대응(NVDA·MU)",
+   "MU 20일선(744달러) 지지 여부",
+   "ANT 1/5 락업 해제"
+  ]
+ },
+ "news": {
+  "market_wrap": "12/24 반일장에서 S&P500 +0.7%(7,431), 나스닥 +0.6%(25,187), 다우 +0.9% 상승, VIX 14.8로 하락. 반도체(SOX)는 -0.9%로 소외됐고 거래는 얇았음.",
+  "mood": "위험선호",
+  "top_news": [
+   {
+    "rank": 1,
+    "title": "트럼프 '칩 수출통제법 서명'",
+    "summary": "트럼프가 문제가 많을 수 있지만 서명하겠다고 밝힘. 법안은 AI 첨단칩의 대중 접근을 제한함.",
+    "impact": "하락",
+    "affects": "NASDAQ",
+    "why": "반도체 대형주의 중국 매출 전망과 투자 심리에 직접 영향.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+   },
+   {
+    "rank": 2,
+    "title": "中, 희토류 보복 검토",
+    "summary": "중국이 희토류 통제 확대를 검토 중이나 결정은 미확인. 무역 휴전은 2027년 7/10까지 연장, 별도 희토류 유예는 1/10 만료.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "보복이 현실화되면 반도체·제조 공급망에 충격.",
+    "source": "TechTimes",
+    "url": "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
+   },
+   {
+    "rank": 3,
+    "title": "금리 부담: 10년물 5%대",
+    "summary": "11월 PCE가 3.8%로 예상(3.7%)을 웃돌아 금리인상 경계가 남음. 12/31 새벽 FOMC 의사록 공개.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "금리 상승은 성장주 밸류에이션에 부담.",
+    "source": "Invezz",
+    "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
+   },
+   {
+    "rank": 4,
+    "title": "호르무즈 유조선 공격 지속",
+    "summary": "이란의 유조선 공격이 이어지며 12/21 브렌트유가 상승함. 연휴 중 추가 충돌 여부에 유의.",
+    "impact": "혼조",
+    "affects": "S&P500",
+    "why": "유가 급등 시 물가·금리 기대가 다시 높아짐.",
+    "source": "Nation Thailand",
+    "url": "https://nationthailand.com/news/world/40074861"
+   },
+   {
+    "rank": 5,
+    "title": "연말 랠리 구간·얇은 거래",
+    "summary": "25일 휴장 후 28일 재개장. 연말 마지막 5거래일이 시작됐으나 거래량이 적어 뉴스에 출렁일 수 있음.",
+    "impact": "혼조",
+    "affects": "둘다",
+    "why": "낮은 유동성은 지수 변동폭을 키움.",
+    "source": "FinanceFeeds",
+    "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/"
+   }
+  ],
+  "tonight": [
+   "12/25(금) 크리스마스 휴장(오늘 밤 미국장 없음)",
+   "12/28(월) 23:30 정규장 재개",
+   "12/31(목) 04:00 FOMC 의사록",
+   "1/1(금) 신년 휴장"
+  ]
+ }
+}
