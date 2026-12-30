@@ -1,0 +1,9 @@
+{"session_date":"2026-12-30",
+"tickers":{
+"NVDA":{"close":136.67,"change_pct":-2.45},
+"GOOGL":{"close":null,"change_pct":-1.2,"target_mean":410.08,"buy":47,"hold":5,"sell":0},
+"PANW":{"close":null,"change_pct":3.0},
+"ANT":{"close":153.37,"change_pct":2.02,"target_mean":153.55,"buy":43,"hold":3,"sell":0,"high_52w":161.87,"low_52w":73.85},
+"BUG":{"close":null,"change_pct":null}},
+"indices":{"^GSPC":{"close":7331.44,"change_pct":-0.84},"^IXIC":{"close":24729.82,"change_pct":-0.83},
+"^DJI":{"close":49962.51,"change_pct":-0.98},"^VIX":{"close":16.82,"change_pct":8.17},"^TNX":{"close":5.06,"change_pct":null}}}

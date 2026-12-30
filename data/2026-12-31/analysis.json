@@ -1,0 +1,449 @@
+{
+ "meta": {
+  "mode": "daily",
+  "model": "sonnet",
+  "session_date": "2026-12-30",
+  "notes": "비상 모드: yfinance 수집 지연·차단으로 웹검색 시세 사용. GOOGL·PANW는 등락률만 확인(TheStreet 기준, 종가 미확인). BUG는 종가·등락률 미확인(장중 수치만). 이동평균·다수 52주 고저·환율·SOX 누락으로 가격 레벨 대부분 생략. 목표가 평균(GOOGL·ANT)은 MarketBeat 집계라 평소 출처와 다를 수 있음. 다음 실적일은 직전 자료 기준. 1/1(금) 미국 휴장, 12/31은 정상 거래."
+ },
+ "tickers": {
+  "NVDA": {
+   "headline": "고객 이탈 보도·매파 연준에 -2.5%",
+   "move_reasons": [
+    "주요 고객의 경쟁 칩 검토 보도",
+    "1/1 對中 칩 수출통제 발효 앞둔 부담",
+    "매파적 FOMC 의사록에 증시 동반 약세"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "부정",
+    "summary": "수출통제 발효와 고객의 대체 칩 검토 보도가 겹쳐 단기 심리 부담이 큼. 연말 저유동성으로 변동성 확대 가능.",
+    "key_events": [
+     "1/1(금) 對中 수출통제 발효·미국 휴장",
+     "1/26~27 FOMC",
+     "2/24(수) 실적(직전 자료 기준)"
+    ],
+    "watch_points": [
+     "中 대응 수위",
+     "구글 TPU·AMD의 고객 확보 확대"
+    ]
+   },
+   "analyst_take": "12월 들어 BofA·웰스파고·UBS 등이 목표가를 낮췄으나 매수 의견은 유지. 당일 기준 컨센서스 목표가는 확인하지 못함.",
+   "extra_actions": [
+    {
+     "date": "12/21",
+     "firm": "UBS",
+     "rating": "Buy",
+     "note": "매수 유지·목표 하향",
+     "target": 170,
+     "prior_target": 220
+    },
+    {
+     "date": "12/17",
+     "firm": "Wells Fargo",
+     "rating": "Buy",
+     "note": "목표가 하향",
+     "target": 200,
+     "prior_target": 250
+    },
+    {
+     "date": "12/15",
+     "firm": "BofA",
+     "rating": "Buy",
+     "note": "목표가 하향",
+     "target": 180,
+     "prior_target": 280
+    }
+   ],
+   "moat_watch": {
+    "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+    "status": "주의",
+    "threats": [
+     {
+      "issue": "구글 TPU·AMD로 고객 분산, CUDA 의존 완화",
+      "type": "고객이탈",
+      "severity": "중간",
+      "new": true,
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/31/google-amd-gain-ground-as-nvidia-customers-explore-alternatives"
+     },
+     {
+      "issue": "對中 수출통제법 1/1 발효, 中 반발",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+     }
+    ],
+    "verdict": "CUDA 해자는 유지되나 대형 고객의 대체 칩 확대는 점검 필요"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "추가 매수는 미루고 확인",
+    "if_up": "수출통제 관련 中 대응이 제한적이고 반등 시 → 보유 유지, 추격 매수는 자제",
+    "if_down": "中 보복이나 고객의 대체 칩 전환이 추가 확인될 시 → 비중 일부 축소 검토",
+    "levels": [],
+    "risk": "대체 칩 우려가 과도한 것으로 확인돼 빠르게 반등할 경우"
+   },
+   "sources": [
+    {
+     "title": "Google, AMD gain ground as Nvidia customers explore alternatives",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/31/google-amd-gain-ground-as-nvidia-customers-explore-alternatives"
+    },
+    {
+     "title": "A Broad Selloff Wipes Out the S&P 500's December Gain",
+     "url": "https://pro.thestreet.com/market-commentary/a-broad-selloff-wipes-out-the-sp-500s-december-gain-with-one-day-to-go"
+    },
+    {
+     "title": "Stock Market Today, Dec. 30 (Fool)",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-ionq-rises-defying-the-broader-market-s-decline/"
+    }
+   ]
+  },
+  "GOOGL": {
+   "headline": "제미나이 해킹 여파 -1.2%",
+   "move_reasons": [
+    "Gemini 모델 2종 코드 탈취 공개 여파",
+    "매파 의사록발 빅테크 전반 약세"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "해킹 피해 범위의 추가 공개가 단기 변수임. TPU 외부 판매 확대 보도는 우호적 재료.",
+    "key_events": [
+     "1/26~27 FOMC",
+     "2/3(수) 실적(직전 자료 기준)",
+     "2/9(화) CEO 하원 청문회"
+    ],
+    "watch_points": [
+     "탈취 범위(가중치 포함 여부)",
+     "TPU 대형 계약 후속"
+    ]
+   },
+   "analyst_take": "MarketBeat 집계는 매수 우위, 평균 목표가 410달러. 12월 15일 Stifel은 300달러를 제시해 의견 폭이 있음.",
+   "extra_actions": [
+    {
+     "date": "12/15",
+     "firm": "Stifel",
+     "rating": "-",
+     "note": "목표가 300달러 제시",
+     "target": 300
+    }
+   ],
+   "moat_watch": {
+    "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "Gemini 모델 2종 코드 탈취, 범위 미공개",
+      "type": "기타",
+      "severity": "중간",
+      "new": false,
+      "url": "https://pro.thestreet.com/market-commentary/a-broad-selloff-wipes-out-the-sp-500s-december-gain-with-one-day-to-go"
+     }
+    ],
+    "verdict": "검색·TPU 해자 유지. TPU 외부 확산은 강점, 유출 범위는 점검"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "해킹 범위 확인하며 보유",
+    "if_up": "피해가 제한적이라고 확인될 시 → 보유 유지, 실적(2/3) 전까지 흐름 점검",
+    "if_down": "핵심 모델 자산 유출로 확대 공개될 시 → 추가 매수 보류, 비중 점검 검토",
+    "levels": [],
+    "risk": "유출 범위가 확대되거나 AI 투자 부담이 부각될 경우"
+   },
+   "sources": [
+    {
+     "title": "Alphabet (GOOGL) Shares Down 1.2%",
+     "url": "https://www.marketbeat.com/instant-alerts/price-alphabet-nasdaq-googl-shares-down-12-heres-why-2026-12-30/"
+    },
+    {
+     "title": "A Broad Selloff Wipes Out the S&P 500's December Gain",
+     "url": "https://pro.thestreet.com/market-commentary/a-broad-selloff-wipes-out-the-sp-500s-december-gain-with-one-day-to-go"
+    },
+    {
+     "title": "Google, AMD gain ground as Nvidia customers explore alternatives",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/31/google-amd-gain-ground-as-nvidia-customers-explore-alternatives"
+    }
+   ]
+  },
+  "PANW": {
+   "headline": "AI 해킹 우려에 보안주 강세 +3%",
+   "move_reasons": [
+    "Gemini 코드 탈취·州정부 해킹에 보안 수요 기대",
+    "Jefferies 목표가 550달러 상향 보도",
+    "장중 535달러대 최고가, StoneX 하향에 상승폭 축소"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "AI발 보안 위협은 우호적 재료지만 급등 뒤 밸류 부담이 커짐. 차익실현 변동성에 유의.",
+    "key_events": [
+     "1/26~27 FOMC",
+     "2/16(화) 실적(직전 자료 기준)"
+    ],
+    "watch_points": [
+     "해킹 후속 보도",
+     "밸류에이션 관련 의견 하향 확산 여부"
+    ]
+   },
+   "analyst_take": "Jefferies는 450→550달러로 상향(매수), StoneX는 밸류·AI 투자 부담을 이유로 보유로 하향. 긍정론 우세하나 가격 부담 지적이 늘고 있음.",
+   "extra_actions": [
+    {
+     "date": "12/30",
+     "firm": "StoneX",
+     "rating": "Hold",
+     "note": "밸류 부담, $400 목표 철회"
+    },
+    {
+     "date": "12월",
+     "firm": "Jefferies",
+     "rating": "Buy",
+     "note": "목표가 상향",
+     "target": 550,
+     "prior_target": 450
+    }
+   ],
+   "moat_watch": {
+    "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "새로운 위협 이슈 없음"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "급등 직후 추격 자제",
+    "if_up": "장중 고점(536달러) 부근 돌파 시에도 → 추격보다 안착 확인 후 판단",
+    "if_down": "보안주 차익실현으로 조정 시 → 보안 수요 논리 유지 확인 후 분할 진입 검토",
+    "levels": [],
+    "risk": "보안 지출 가속으로 조정 없이 상승이 이어질 경우"
+   },
+   "sources": [
+    {
+     "title": "Why is Palo Alto Networks stock surging today?",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532"
+    },
+    {
+     "title": "Palo Alto stock hits record high despite downgrade",
+     "url": "https://rollingout.com/2026/12/30/palo-alto-stock-hits-record-high-despite/"
+    },
+    {
+     "title": "A Broad Selloff Wipes Out the S&P 500's December Gain",
+     "url": "https://pro.thestreet.com/market-commentary/a-broad-selloff-wipes-out-the-sp-500s-december-gain-with-one-day-to-go"
+    }
+   ]
+  },
+  "ANT": {
+   "headline": "약세장 속 반등 +2.0%",
+   "move_reasons": [
+    "Citi 매수·목표가 185달러 분석 재조명",
+    "AI 모델 성장 기대에 지수 약세와 차별화",
+    "거래량은 평균보다 적어 수급 영향 제한적"
+   ],
+   "driver_type": "개별이슈",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "1/5 약 3억300만 주 락업 해제가 최대 변수임. 기기정보 수집 논란의 고객 반응도 점검 필요.",
+    "key_events": [
+     "1/5(화) 락업 해제",
+     "1/26~27 FOMC",
+     "2/9(화) CEO 하원 청문회"
+    ],
+    "watch_points": [
+     "락업 물량 소화",
+     "Claude 데스크톱 논란 확산"
+    ]
+   },
+   "analyst_take": "MarketBeat 집계 평균 목표가 154달러로 종가와 비슷. Citi는 185달러(매수)를 제시했으나 현금 소진·경쟁을 위험으로 꼽음.",
+   "extra_actions": [
+    {
+     "date": "12월",
+     "firm": "Citi",
+     "rating": "Buy",
+     "note": "AI 시장 초기 단계",
+     "target": 185
+    },
+    {
+     "date": "12/14",
+     "firm": "Bernstein",
+     "rating": "Outperform",
+     "note": "신규 커버",
+     "target": 140
+    },
+    {
+     "date": "12/10",
+     "firm": "Rosenblatt",
+     "rating": "Buy",
+     "note": "신규 커버",
+     "target": 145
+    }
+   ],
+   "moat_watch": {
+    "moat": "Claude 모델 성능과 기업용 AI 고객 기반",
+    "status": "주의",
+    "threats": [
+     {
+      "issue": "데스크톱 기기정보 수집 시험에 이용자 해지 보도",
+      "type": "기타",
+      "severity": "낮음",
+      "new": true,
+      "url": "https://www.tipranks.com/news/anthropic-stock-ant-holds-up-as-angry-claude-users-cancel-subscriptions-over-hidden-device-check"
+     }
+    ],
+    "verdict": "기업 고객(팀·엔터프라이즈·API)은 시험 대상 아님. 해자 영향 제한적"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "락업 소화 확인 후 판단",
+    "if_up": "52주 고점(162달러) 돌파 시 → 락업 물량 소화를 확인한 뒤 분할 진입 검토",
+    "if_down": "락업 해제로 급락 시 → 수급 안정 확인 후 분할 진입 검토",
+    "levels": [
+     {
+      "label": "목표",
+      "price": 153.55,
+      "basis": "증권사 평균 목표가(MarketBeat)"
+     },
+     {
+      "label": "저항",
+      "price": 161.87,
+      "basis": "52주 고점"
+     }
+    ],
+    "risk": "락업 물량이 무난히 소화돼 진입 기회 없이 오를 경우"
+   },
+   "sources": [
+    {
+     "title": "Stock Market Today, Dec. 30 (Fool)",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-ionq-rises-defying-the-broader-market-s-decline/"
+    },
+    {
+     "title": "What Citi's $185 Target Means for Anthropic Stock",
+     "url": "https://finance.yahoo.com/technology/ai/articles/citi-185-target-means-anthropic-111752469.html"
+    },
+    {
+     "title": "Anthropic Stock Holds Up as Claude Users Cancel",
+     "url": "https://www.tipranks.com/news/anthropic-stock-ant-holds-up-as-angry-claude-users-cancel-subscriptions-over-hidden-device-check"
+    },
+    {
+     "title": "Anthropic PBC Shares Up 2%",
+     "url": "https://www.marketbeat.com/instant-alerts/price-anthropic-pbc-nasdaq-ant-shares-up-2-still-a-buy-2026-12-30/"
+    }
+   ]
+  },
+  "BUG": {
+   "headline": "잇단 해킹에 보안 ETF 급등",
+   "move_reasons": [
+    "Fortinet·Cloudflare·PANW 등 상위 편입주 동반 강세",
+    "Gemini 코드 탈취·美 州정부 해킹 여파",
+    "장중 +6% 안팎(종가 미확인)"
+   ],
+   "driver_type": "섹터",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "해킹 사건으로 보안 지출 기대가 커졌으나 단기 급등과 높은 밸류가 부담임.",
+    "key_events": [
+     "1/26~27 FOMC",
+     "2/16(화) PANW 실적(직전 자료 기준)"
+    ],
+    "watch_points": [
+     "해킹 후속 보도",
+     "편입주 차익실현"
+    ]
+   },
+   "analyst_take": "상위 비중은 Fortinet 7.22%·Cloudflare 7.02%·PANW 6.93%(12/30 기사 기준). PANW는 Jefferies 상향과 StoneX 하향이 엇갈림.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "AI發 위협 확대에 따른 보안 지출의 구조적 성장",
+    "status": "이상 없음",
+    "threats": [],
+    "verdict": "업종 투자 논리 유지. 고밸류는 별도 위험"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "급등 추격보다 조정 대기",
+    "if_up": "강세가 이어져도 → 추격 매수는 자제하고 눌림 확인",
+    "if_down": "차익실현 조정 시 → 분할 진입 검토, PANW 중복 비중(약 7%) 고려",
+    "levels": [],
+    "risk": "보안 테마 랠리가 조정 없이 이어질 경우"
+   },
+   "sources": [
+    {
+     "title": "Why the Global X Cybersecurity ETF Jumped Nearly 6% Today",
+     "url": "https://www.fool.com/investing/2026/12/30/why-the-global-x-cybersecurity-etf-jumped-nearly-6-today/"
+    },
+    {
+     "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
+    }
+   ]
+  }
+ },
+ "strategy_summary": {
+  "overview": "금리 인상 우려 속 연말 저유동성 장세라 추격 매수는 자제함. 보유주는 유지하되 1/1 수출통제 발효와 NVDA 고객 분산 보도를 점검함.",
+  "focus": [
+   "NVDA: 고객 대체 칩 검토·1/1 수출통제",
+   "보안주(PANW·BUG): 급등 후 변동성",
+   "ANT: 1/5 락업 해제"
+  ]
+ },
+ "news": {
+  "market_wrap": "S&P500 -0.84%, 나스닥 -0.83%로 3거래일 연속 하락. 매파적 의사록에 VIX가 16.8로 올랐고 보안주만 강세.",
+  "mood": "위험회피",
+  "top_news": [
+   {
+    "rank": 1,
+    "title": "FOMC 의사록, 추가 인상 시사",
+    "summary": "12월 회의 참석자 거의 전원이 추가 인상이 적절하다고 봄. 선물시장은 1월 인상 확률을 85%로 반영.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "금리 상승이 주식 밸류에이션을 압박함.",
+    "source": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+   },
+   {
+    "rank": 2,
+    "title": "AI 해킹 우려에 보안주 급등",
+    "summary": "구글 Gemini 코드 탈취와 美 州정부 해킹이 이어짐. 보안주는 최고치, 구글은 약세.",
+    "impact": "혼조",
+    "affects": "NASDAQ",
+    "why": "보안 지출 기대와 AI 기업 신뢰 우려가 엇갈림.",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
+   },
+   {
+    "rank": 3,
+    "title": "對中 AI칩 수출통제 1/1 발효",
+    "summary": "트럼프 대통령은 서명 없이 발효되도록 두겠다고 밝힘. 中은 대만 여당을 비판하며 반발.",
+    "impact": "하락",
+    "affects": "NASDAQ",
+    "why": "반도체 매출 제약과 보복 가능성이 기술주에 부담.",
+    "source": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+   },
+   {
+    "rank": 4,
+    "title": "엔비디아 고객들, 대체 칩 모색",
+    "summary": "로이터는 구글 TPU·AMD가 점유를 넓히고 있다고 보도. 메타의 TPU 용량 임차 보도도 포함.",
+    "impact": "혼조",
+    "affects": "NASDAQ",
+    "why": "지수 비중 큰 엔비디아의 성장 기대에 영향.",
+    "source": "Reuters(The Star)",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/31/google-amd-gain-ground-as-nvidia-customers-explore-alternatives"
+   },
+   {
+    "rank": 5,
+    "title": "국제유가 약 3% 하락",
+    "summary": "美 원유재고가 예상보다 크게 늘며 장중 WTI가 2.6~3% 내림.",
+    "impact": "혼조",
+    "affects": "S&P500",
+    "why": "물가 부담은 덜지만 에너지주에는 악재.",
+    "source": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+   }
+  ],
+  "tonight": [
+   "12/31(목) 10:30 中 12월 공식 PMI",
+   "12/31(목) 22:30 美 주간 실업수당 청구",
+   "1/1(금) 04:00 美 채권시장 조기 마감(주식은 정상 거래)",
+   "1/1(금) 美 증시 휴장(신정)"
+  ]
+ }
+}
