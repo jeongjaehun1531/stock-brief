@@ -1,0 +1,522 @@
+{
+ "meta": {
+  "mode": "daily",
+  "model": "sonnet",
+  "session_date": "2026-12-31",
+  "notes": "BUG는 market.json 시세 없음: 종가·등락률·가격 레벨 생략(편입 비중은 운용사 페이지 12/30 기준). 1/1(금) 美 휴장. NVDA 목표가 변경 3건은 직전 브리핑 인용(재확인 안 함). Jefferies·Yorkville의 ANT 의견 일자는 '12월'로만 확인. 지표 일정은 TD Economics(12/24) 표 기준이라 변동 가능."
+ },
+ "tickers": {
+  "NVDA": {
+   "headline": "연말 약세·中 규제 부담 -1.3%",
+   "move_reasons": [
+    "1/1 對中 AI칩 수출통제 발효 앞둔 부담",
+    "싱가포르 칩 우회수출 수사·주문취소 보도",
+    "10년물 5.2% 급등에 기술주 전반 약세"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "부정",
+    "summary": "수출통제 발효와 中의 대응, 우회수출 수사가 단기 부담임. 고용지표 결과에 따른 금리 변동도 변수.",
+    "key_events": [
+     "1/1(금) 對中 수출통제 발효·美 휴장",
+     "1/8(금) 22:30 美 12월 고용보고서",
+     "1/26~27 FOMC",
+     "2/24(수) 실적발표"
+    ],
+    "watch_points": [
+     "中 보복 수위(초기엔 제한적 전망)",
+     "20일선(134.7달러) 지지 여부"
+    ]
+   },
+   "analyst_take": "12월 BofA·웰스파고·UBS가 목표가를 낮췄지만 매수 의견은 유지. 컨센서스 평균 231.9달러, 매수 51·보유 12·매도 2명.",
+   "extra_actions": [
+    {
+     "date": "12/21",
+     "firm": "UBS",
+     "rating": "Buy",
+     "note": "매수 유지·목표 하향",
+     "target": 170,
+     "prior_target": 220
+    },
+    {
+     "date": "12/17",
+     "firm": "Wells Fargo",
+     "rating": "Buy",
+     "note": "목표가 하향",
+     "target": 200,
+     "prior_target": 250
+    },
+    {
+     "date": "12/15",
+     "firm": "BofA",
+     "rating": "Buy",
+     "note": "목표가 하향",
+     "target": 180,
+     "prior_target": 280
+    }
+   ],
+   "moat_watch": {
+    "moat": "CUDA 소프트웨어 생태계와 개발자 락인",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "구글 TPU·AMD로 고객 분산, CUDA 의존 완화",
+      "type": "고객이탈",
+      "severity": "중간",
+      "new": false,
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/31/google-amd-gain-ground-as-nvidia-customers-explore-alternatives"
+     },
+     {
+      "issue": "對中 수출통제법 1/1 발효, 中 대응 예고",
+      "type": "규제",
+      "severity": "중간",
+      "new": false,
+      "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+     }
+    ],
+    "verdict": "새로운 위협 없음. CUDA 해자 유지, 고객의 대체 칩 확대는 계속 점검"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "20일선 지키는지 확인",
+    "if_up": "50일선(161달러) 회복 시 → 비중 유지, 그 전까지 추격 추가는 자제",
+    "if_down": "20일선(134.7달러) 이탈 후 52주 저점(118달러) 접근 시 → 비중 일부 축소 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 134.68,
+      "basis": "20일선"
+     },
+     {
+      "label": "지지",
+      "price": 118.25,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 160.98,
+      "basis": "50일선"
+     }
+    ],
+    "risk": "中 대응이 약하고 수사 우려가 과도한 것으로 확인돼 급반등할 경우"
+   },
+   "sources": [
+    {
+     "title": "Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+    },
+    {
+     "title": "Stock Market Today Live, December 31, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "title": "China likely to start small in retaliation",
+     "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+    },
+    {
+     "title": "Google, AMD gain ground as Nvidia customers explore alternatives",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/31/google-amd-gain-ground-as-nvidia-customers-explore-alternatives"
+    }
+   ]
+  },
+  "GOOGL": {
+   "headline": "약세장 속 선방 -0.3%",
+   "move_reasons": [
+    "유가·금리 급등에 지수 -0.9% 동반 약세",
+    "지수보다 낙폭 작아 상대적으로 선방",
+    "Gemini 코드 탈취 공개 여파는 점검 중"
+   ],
+   "driver_type": "매크로",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "20·50일선 아래에서 방향성 확인 구간임. 금리 흐름과 해킹 피해 범위 추가 공개가 변수.",
+    "key_events": [
+     "1/8(금) 22:30 美 12월 고용보고서",
+     "1/26~27 FOMC",
+     "2/3(수) 실적발표"
+    ],
+    "watch_points": [
+     "50일선(287.9달러) 회복 여부",
+     "코드 탈취 범위 추가 공개"
+    ]
+   },
+   "analyst_take": "12/30 Yorkville Ives가 400달러(Outperform) 제시, 12/15 Stifel은 300달러. 컨센서스 평균 393.4달러, 매수 54·보유 7명.",
+   "extra_actions": [
+    {
+     "date": "12/30",
+     "firm": "Yorkville Ives",
+     "rating": "Outperform",
+     "note": "목표가 400달러 제시",
+     "target": 400
+    },
+    {
+     "date": "12/15",
+     "firm": "Stifel",
+     "rating": "-",
+     "note": "목표가 300달러 제시",
+     "target": 300
+    }
+   ],
+   "moat_watch": {
+    "moat": "검색 점유율·데이터와 자체 AI 인프라(TPU) 수직 통합",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "Gemini 모델 2종 코드 탈취, 범위 미공개",
+      "type": "기타",
+      "severity": "중간",
+      "new": false,
+      "url": "https://www.marketbeat.com/instant-alerts/consensus-alphabet-inc-nasdaq-googl-stock-has-average-target-price-of-41008-according-to-brokerages-2026-12-31/"
+     }
+    ],
+    "verdict": "새로운 위협 없음. 검색·TPU 해자 유지"
+   },
+   "action_plan": {
+    "stance": "보유 유지",
+    "summary": "50일선 회복 여부 관찰",
+    "if_up": "50일선(287.9달러) 회복 시 → 보유 유지, 실적(2/3) 전까지 흐름 점검",
+    "if_down": "52주 저점(259달러) 이탈 시 → 비중 일부 축소로 리스크 관리 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 259.0,
+      "basis": "52주 저점"
+     },
+     {
+      "label": "저항",
+      "price": 287.92,
+      "basis": "50일선"
+     },
+     {
+      "label": "목표",
+      "price": 393.44,
+      "basis": "증권사 평균 목표가"
+     }
+    ],
+    "risk": "해킹 피해 확대나 AI 투자비 부담이 부각될 경우"
+   },
+   "sources": [
+    {
+     "title": "Alphabet average target price (MarketBeat)",
+     "url": "https://www.marketbeat.com/instant-alerts/consensus-alphabet-inc-nasdaq-googl-stock-has-average-target-price-of-41008-according-to-brokerages-2026-12-31/"
+    },
+    {
+     "title": "Yorkville Ives $400 target",
+     "url": "https://www.marketbeat.com/instant-alerts/analyst-alphabet-nasdaq-googl-given-a-40000-price-target-at-yorkville-ives-2026-12-30/"
+    },
+    {
+     "title": "Dow Slides 441 Points in Final Session of 2026",
+     "url": "https://kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+    }
+   ]
+  },
+  "PANW": {
+   "headline": "StoneX 하향·차익실현 -1.7%",
+   "move_reasons": [
+    "StoneX 보유 하향(밸류·AI 투자 부담)",
+    "52주 고점 부근 급등 뒤 차익실현",
+    "S&P500 -0.9% 등 시장 약세 동반"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "보안 수요 기대는 유효하나 1개월 +29% 급등으로 밸류 부담이 큼. 금리 상승 시 조정 변동성에 유의.",
+    "key_events": [
+     "1/8(금) 22:30 美 12월 고용보고서",
+     "1/26~27 FOMC",
+     "2/16(화) 실적발표"
+    ],
+    "watch_points": [
+     "추가 투자의견 하향 여부",
+     "20일선(474.8달러) 지지"
+    ]
+   },
+   "analyst_take": "StoneX가 보유로 낮추고 400달러 목표를 철회, 12/7 Mizuho는 510달러로 상향. 평균 목표가 436.9달러는 현재가보다 낮음.",
+   "extra_actions": [
+    {
+     "date": "12/30",
+     "firm": "StoneX",
+     "rating": "Hold",
+     "note": "밸류 부담, $400 목표 철회"
+    },
+    {
+     "date": "12/07",
+     "firm": "Mizuho",
+     "rating": "Outperform",
+     "note": "목표가 상향",
+     "target": 510,
+     "prior_target": 440
+    }
+   ],
+   "moat_watch": {
+    "moat": "방화벽·SASE·SOC 통합 플랫폼과 고객 락인",
+    "status": "주의",
+    "threats": [
+     {
+      "issue": "보안업체 간 가격경쟁 가능성 지적(논평)",
+      "type": "경쟁",
+      "severity": "낮음",
+      "new": true,
+      "url": "https://247wallst.com/investing/2026/12/26/compete-each-other-into-the-stone-age-josh-browns-warning-for-cybersecurity-stocks/"
+     }
+    ],
+    "verdict": "플랫폼 해자 유지. 가격경쟁은 아직 전망 단계"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "조정 폭 확인 후 판단",
+    "if_up": "52주 고점(536달러) 돌파 시 → 추격보다 안착 확인 후 판단",
+    "if_down": "20일선(475달러) 부근 조정 시 → 지지 확인 후 분할 진입 검토",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 474.83,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 535.85,
+      "basis": "52주 고점"
+     }
+    ],
+    "risk": "AI 보안 지출 가속으로 조정 없이 상승이 이어질 경우"
+   },
+   "sources": [
+    {
+     "title": "PANW Shares Down 1.7% Following Analyst Downgrade",
+     "url": "https://www.marketbeat.com/instant-alerts/price-palo-alto-networks-nasdaq-panw-shares-down-17-following-analyst-downgrade-2026-12-31/"
+    },
+    {
+     "title": "Palo Alto Networks gets a rare downgrade",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-gets-rare-142359342.html"
+    },
+    {
+     "title": "Josh Brown's warning for cybersecurity stocks",
+     "url": "https://247wallst.com/investing/2026/12/26/compete-each-other-into-the-stone-age-josh-browns-warning-for-cybersecurity-stocks/"
+    }
+   ]
+  },
+  "ANT": {
+   "headline": "락업 해제 앞두고 -5.7%",
+   "move_reasons": [
+    "1/5 최대 3억300만 주 매도 가능 부담",
+    "AI 관련주 4일째 약세 흐름",
+    "10년물 5.2% 급등에 고성장주 압박"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "부정",
+    "summary": "1/5 락업 해제가 최대 변수로 물량 부담에 따른 변동성 확대 가능. 1/19·2/2 추가 해제도 대기 중.",
+    "key_events": [
+     "1/5(화) 락업 해제(최대 3억300만 주)",
+     "1/19(화) 추가 락업 해제",
+     "1/26~27 FOMC",
+     "2/2(화) 추가 락업 해제"
+    ],
+    "watch_points": [
+     "락업 후 거래량·낙폭",
+     "20일선(135.6달러) 지지"
+    ]
+   },
+   "analyst_take": "평균 목표가 149.5달러(매수 42·보유 4·매도 1). Citi 185달러, Jefferies 165달러, Yorkville Ives 120달러로 시각 차가 큼.",
+   "extra_actions": [
+    {
+     "date": "12/22",
+     "firm": "Citi",
+     "rating": "Buy",
+     "note": "신규 커버",
+     "target": 185
+    },
+    {
+     "date": "12월",
+     "firm": "Jefferies",
+     "rating": "Buy",
+     "note": "최선호주 유지",
+     "target": 165
+    },
+    {
+     "date": "12월",
+     "firm": "Yorkville Ives",
+     "rating": "-",
+     "note": "강세 시나리오 200달러",
+     "target": 120
+    }
+   ],
+   "moat_watch": {
+    "moat": "Claude 모델 성능과 기업용 AI 고객 기반",
+    "status": "이상 없음",
+    "threats": [
+     {
+      "issue": "데스크톱 기기정보 수집 시험에 이용자 해지 보도",
+      "type": "기타",
+      "severity": "낮음",
+      "new": false,
+      "url": "https://www.tipranks.com/news/anthropic-stock-ant-holds-up-as-angry-claude-users-cancel-subscriptions-over-hidden-device-check"
+     }
+    ],
+    "verdict": "새로운 위협 없음. 급락은 수급 요인이 큼"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "락업 물량 소화 확인",
+    "if_up": "52주 고점(162달러) 돌파 시 → 락업 물량 소화 확인 뒤 분할 진입 검토",
+    "if_down": "20일선(135.6달러) 이탈 시 → 진입을 미루고 수급 안정 확인",
+    "levels": [
+     {
+      "label": "지지",
+      "price": 135.56,
+      "basis": "20일선"
+     },
+     {
+      "label": "저항",
+      "price": 161.87,
+      "basis": "52주 고점"
+     },
+     {
+      "label": "목표",
+      "price": 149.52,
+      "basis": "증권사 평균 목표가"
+     }
+    ],
+    "risk": "락업 물량이 무난히 소화돼 진입 기회 없이 반등할 경우"
+   },
+   "sources": [
+    {
+     "title": "Stock Market Today Live, December 31, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+     "title": "Anthropic: Record Close Before 303M Share Unlock",
+     "url": "https://financefeeds.com/anthropic-ant-stock-157-saturday-week-ahead-lock-up-5-january-bull-165-bear-138/"
+    }
+   ]
+  },
+  "BUG": {
+   "headline": "종가 미수집·보안주 점검",
+   "move_reasons": [
+    "12/31 BUG 종가·등락률은 미수집",
+    "3위 편입 PANW -1.7%(StoneX 하향 여파)",
+    "지수 약세·10년물 급등은 성장주 부담"
+   ],
+   "driver_type": "혼합",
+   "weekly_outlook": {
+    "stance": "중립",
+    "summary": "AI발 위협에 따른 보안 수요 논리는 유효함. 급등 뒤 밸류 부담과 금리 상승은 조정 요인.",
+    "key_events": [
+     "1/26~27 FOMC",
+     "2/16(화) PANW 실적발표"
+    ],
+    "watch_points": [
+     "상위 편입주 차익실현",
+     "해킹 후속 보도"
+    ]
+   },
+   "analyst_take": "상위 비중(12/30 기준) Fortinet 7.15%·Cloudflare 6.96%·PANW 6.78%. PANW는 StoneX 하향과 Mizuho 상향(12/7)이 엇갈림.",
+   "extra_actions": [],
+   "moat_watch": {
+    "moat": "AI發 위협 확대에 따른 보안 지출의 구조적 성장",
+    "status": "주의",
+    "threats": [
+     {
+      "issue": "보안업계 가격경쟁으로 마진 압박 우려(논평)",
+      "type": "경쟁",
+      "severity": "낮음",
+      "new": true,
+      "url": "https://247wallst.com/investing/2026/12/26/compete-each-other-into-the-stone-age-josh-browns-warning-for-cybersecurity-stocks/"
+     }
+    ],
+    "verdict": "업종 성장 논리 유지. 가격경쟁은 전망 단계"
+   },
+   "action_plan": {
+    "stance": "관망",
+    "summary": "시세 확인 후 조정 대기",
+    "if_up": "보안주 강세가 이어져도 → 추격 매수는 자제",
+    "if_down": "편입주 차익실현 조정 시 → 분할 진입 검토, PANW 중복(약 7%) 고려",
+    "levels": [],
+    "risk": "보안 테마 랠리가 조정 없이 이어질 경우"
+   },
+   "sources": [
+    {
+     "title": "Global X Cybersecurity ETF (BUG)",
+     "url": "https://www.globalxetfs.com/funds/bug"
+    },
+    {
+     "title": "Josh Brown's warning for cybersecurity stocks",
+     "url": "https://247wallst.com/investing/2026/12/26/compete-each-other-into-the-stone-age-josh-browns-warning-for-cybersecurity-stocks/"
+    }
+   ]
+  }
+ },
+ "strategy_summary": {
+  "overview": "유가·금리 급등 속 4일 연속 하락한 장세라 새해 첫 주는 추격 매수를 자제함. 보유주는 유지하되 지지선과 수출통제 후속, 고용지표를 점검.",
+  "focus": [
+   "NVDA: 20일선(134.7달러) 지지·中 대응",
+   "ANT: 1/5 락업 해제 물량",
+   "1/8 고용보고서와 10년물 5.2%"
+  ]
+ },
+ "news": {
+  "market_wrap": "2026년 마지막 거래일 S&P500 -0.90%, 나스닥 -0.96%로 4거래일 연속 하락. 유가·금리가 급등했고, 연간으로는 S&P500 +6.1%, 나스닥 +5.4%로 마감.",
+  "mood": "위험회피",
+  "top_news": [
+   {
+    "rank": 1,
+    "title": "美 이란 추가 공습 검토, 유가 급등",
+    "summary": "트럼프 행정부의 추가 타격 검토 보도에 WTI가 5.6% 올라 80.6달러. 호르무즈 해협 불안도 이어짐.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "유가 상승이 물가·금리 부담을 키우고 여행주 등을 압박함.",
+    "source": "Kiplinger",
+    "url": "https://kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+   },
+   {
+    "rank": 2,
+    "title": "10년물 5.2%, 추가 인상 우려",
+    "summary": "12월 FOMC 의사록에서 대부분 위원이 추가 인상을 예상. 10년물 금리는 5.20%로 뛰었음.",
+    "impact": "하락",
+    "affects": "둘다",
+    "why": "할인율 상승으로 성장주 밸류에이션이 눌림.",
+    "source": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+   },
+   {
+    "rank": 3,
+    "title": "對中 AI칩 수출통제 1/1 발효",
+    "summary": "수출통제법이 1/1 발효됨. 中은 우선 제한적 보복으로 대응할 것이란 관측.",
+    "impact": "혼조",
+    "affects": "NASDAQ",
+    "why": "반도체 매출 제약과 보복 확대 여부가 기술주 변수임.",
+    "source": "Quartz(Bloomberg 인용)",
+    "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+   },
+   {
+    "rank": 4,
+    "title": "앤트로픽 1/5 대규모 락업 해제",
+    "summary": "최대 3억300만 주가 매도 가능해짐. 12/31 주가는 5.65% 하락.",
+    "impact": "하락",
+    "affects": "NASDAQ",
+    "why": "나스닥100 편입 대형주의 수급 부담이 AI주 심리에 영향.",
+    "source": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+   },
+   {
+    "rank": 5,
+    "title": "새해 첫 주 고용·ISM 지표 대기",
+    "summary": "1/5 ISM 제조업·구인건수, 1/8 12월 고용보고서가 예정됨. 주간 실업수당 청구는 18.8만 건으로 낮았음.",
+    "impact": "혼조",
+    "affects": "둘다",
+    "why": "고용이 강하면 금리 인상 우려가 커지고 약하면 완화될 수 있음.",
+    "source": "TD Economics",
+    "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm"
+   }
+  ],
+  "tonight": [
+   "1/1(금) 美 증시 휴장(신정), 오늘 밤 거래 없음",
+   "1/4(월) 23:30 美 새해 첫 정규장 개장",
+   "1/4(월) 23:45 美 S&P글로벌 제조업 PMI",
+   "1/6(수) 00:00 美 ISM 제조업·구인건수(JOLTS)",
+   "1/6(수) 22:15 美 ADP 민간고용",
+   "1/8(금) 22:30 美 12월 고용보고서"
+  ]
+ }
+}
